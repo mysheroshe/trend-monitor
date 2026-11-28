@@ -1,0 +1,134 @@
+{
+  "date": "2026-11-28",
+  "timestamp": "2026-11-28T13:57:38.837669-08:00",
+  "product_hunt": [
+    {
+      "name": "Superrelay",
+      "tagline": "One inbox for every app you ship, never priced per ticket",
+      "link": "https://www.producthunt.com/products/superrelay"
+    },
+    {
+      "name": "Tano",
+      "tagline": "Korean vocabulary app that skips the words you know",
+      "link": "https://www.producthunt.com/products/tano"
+    },
+    {
+      "name": "GrayPass",
+      "tagline": "Verify who’s in control before agents make sensitive actions",
+      "link": "https://www.producthunt.com/products/graypass"
+    },
+    {
+      "name": "RetainIQ",
+      "tagline": "Know which customers need attention, why & what to do next",
+      "link": "https://www.producthunt.com/products/retainiq-2"
+    },
+    {
+      "name": "Dex Telemetry",
+      "tagline": "Open-source Datadog for analytics",
+      "link": "https://www.producthunt.com/products/dex-by-exmergo"
+    }
+  ],
+  "toolify": [],
+  "ai_tools": [],
+  "chrome_extensions": [
+    {
+      "name": "QuestionAI Homework Powered AI Assistant",
+      "description": "AI Copilot can answer screenshot queries and assist with writing, summarizing, translating, and grammar checking.",
+      "users": "100,000 users",
+      "rating": "4.7/5.0",
+      "link": "https://chromewebstore.google.com/detail/questionai-homework-power/hajphibbdloomfdkeoejchiikjggnaif"
+    },
+    {
+      "name": "AI Assistant",
+      "description": "AI Assistant helps you answer question, summarize and explain pages and texts!",
+      "users": "1,000 users",
+      "rating": "3/5.0",
+      "link": "https://chromewebstore.google.com/detail/ai-assistant/manahiemhgolofngagbjjefiibejhcgm"
+    },
+    {
+      "name": "Voila – AI Assistant, Copilot and AI Writer",
+      "description": "Seamless personal AI assistant powered by GPT-5 to help you create, write, summarize, brainstorm, and research on any website.",
+      "users": "70,000 users",
+      "rating": "4.6/5.0",
+      "link": "https://chromewebstore.google.com/detail/voila-%E2%80%93-ai-assistant-copi/cakobppopkpmmglabcdcklncbckjpkcl"
+    },
+    {
+      "name": "AI Voice Assistant – Smart Browser Copilot",
+      "description": "AI assistant that works inside your browser tab. Ask by voice and get instant, context-aware AI responses.",
+      "users": "363 users",
+      "rating": "3.9/5.0",
+      "link": "https://chromewebstore.google.com/detail/ai-voice-assistant-%E2%80%93-smar/daamboajoclakkelbnglldlckknjfdjb"
+    },
+    {
+      "name": "Monica: All-In-One AI Assist & Smartest  AI Agent",
+      "description": "One stop AI Assistant with GPT, Claude, Gemini: Chat, Write, Translate, Search, Summarize, image generator, video generation",
+      "users": "3,000,000 users",
+      "rating": "4.8/5.0",
+      "link": "https://chromewebstore.google.com/detail/monica-all-in-one-ai-assi/ofpnmcalabcbjgholdjcjblkibolbppb"
+    }
+  ],
+  "github_trending": [
+    {
+      "name": "elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "today_stars": "1,372 stars today"
+    },
+    {
+      "name": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "today_stars": "809 stars today"
+    },
+    {
+      "name": "HKUDS/CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
+      "today_stars": "561 stars today"
+    },
+    {
+      "name": "jingyaogong/minimind",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "today_stars": "391 stars today"
+    },
+    {
+      "name": "cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "today_stars": "214 stars today"
+    }
+  ],
+  "hacker_news": [
+    {
+      "title": "Moratorium",
+      "author": "floitsch",
+      "score": 424,
+      "comments": 110,
+      "url": "https://cs.stanford.edu/~knuth/moratorium.html"
+    },
+    {
+      "title": "Audible removes download option for purchased audiobooks",
+      "author": "DeepLogin",
+      "score": 859,
+      "comments": 365,
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks"
+    },
+    {
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "author": "eiiot",
+      "score": 74,
+      "comments": 28,
+      "url": "https://tinysfo.com/"
+    },
+    {
+      "title": "Gmail \"Send as\" ends January 2027",
+      "author": "tombakerbuilds",
+      "score": 141,
+      "comments": 93,
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing"
+    },
+    {
+      "title": "Computer Disease (2020)",
+      "author": "jvanderbot",
+      "score": 156,
+      "comments": 56,
+      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/"
+    }
+  ]
+}
