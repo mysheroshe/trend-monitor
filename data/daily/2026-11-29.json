@@ -1,0 +1,134 @@
+{
+  "date": "2026-11-29",
+  "timestamp": "2026-11-29T13:59:19.130605-08:00",
+  "product_hunt": [
+    {
+      "name": "Voice Cursor",
+      "tagline": "Speak to your computer. It handles the rest",
+      "link": "https://www.producthunt.com/products/voice-cursor"
+    },
+    {
+      "name": "Aide",
+      "tagline": "Minimalist Activity Monitor for Mac",
+      "link": "https://www.producthunt.com/products/aide-4"
+    },
+    {
+      "name": "Earth Now",
+      "tagline": "The real Earth, right now, as your Mac's wallpaper",
+      "link": "https://www.producthunt.com/products/earth-now"
+    },
+    {
+      "name": "Nashra",
+      "tagline": "A Hub to productize your expertise",
+      "link": "https://www.producthunt.com/products/nashra-turn-followers-into-clients"
+    },
+    {
+      "name": "Yalqen Browser",
+      "tagline": "An open-source Arc alternative built for developers",
+      "link": "https://www.producthunt.com/products/yalqen-browser"
+    }
+  ],
+  "toolify": [],
+  "ai_tools": [],
+  "chrome_extensions": [
+    {
+      "name": "React Developer Tools",
+      "description": "Adds React debugging tools to the Chrome Developer Tools.\n\nCreated from revision 1d34f91dfd.",
+      "users": "5,000,000 users",
+      "rating": "3.5/5.0",
+      "link": "https://chromewebstore.google.com/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi"
+    },
+    {
+      "name": "Web Developer",
+      "description": "Adds a toolbar button with various web developer tools.",
+      "users": "1,000,000 users",
+      "rating": "4.3/5.0",
+      "link": "https://chromewebstore.google.com/detail/web-developer/bfbameneiokkgbdmiekhjnmfkcnldhhm"
+    },
+    {
+      "name": "Preact Developer Tools",
+      "description": "Adds debugging tools for Preact to Chrome",
+      "users": "6,000 users",
+      "rating": "4.5/5.0",
+      "link": "https://chromewebstore.google.com/detail/preact-developer-tools/ilcajpmogmhpliinlbcdebhbcanbghmd"
+    },
+    {
+      "name": "Next Experience Developer Tools",
+      "description": "Debugging/Profiling tools for your ServiceNow Next Experiences.",
+      "users": "10,000 users",
+      "rating": "4.4/5.0",
+      "link": "https://chromewebstore.google.com/detail/next-experience-developer/ilkodijinjhpdnnfpccijledlapkfmhc"
+    },
+    {
+      "name": "Make DevTool",
+      "description": "Inspect your scenarios in Make at a glance!",
+      "users": "20,000 users",
+      "rating": "3.8/5.0",
+      "link": "https://chromewebstore.google.com/detail/make-devtool/ainnemkhpnjgkhcdkfbhmlenkhehmfhi"
+    }
+  ],
+  "github_trending": [
+    {
+      "name": "elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "today_stars": "1,219 stars today"
+    },
+    {
+      "name": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "today_stars": "825 stars today"
+    },
+    {
+      "name": "HKUDS/CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
+      "today_stars": "617 stars today"
+    },
+    {
+      "name": "jingyaogong/minimind",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "today_stars": "355 stars today"
+    },
+    {
+      "name": "cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "today_stars": "177 stars today"
+    }
+  ],
+  "hacker_news": [
+    {
+      "title": "Why I can't sell you a €1 email inbox",
+      "author": "amaccuish",
+      "score": 477,
+      "comments": 233,
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/"
+    },
+    {
+      "title": "I Fucking Hate Snaps",
+      "author": "kennydale",
+      "score": 57,
+      "comments": 34,
+      "url": "https://ifuckinghatesnaps.com/"
+    },
+    {
+      "title": "If you want failover to work well, use it often",
+      "author": "madflojo",
+      "score": 206,
+      "comments": 51,
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/"
+    },
+    {
+      "title": "How the US Economy Works – an interactive map",
+      "author": "Indian_in_US",
+      "score": 55,
+      "comments": 23,
+      "url": "https://economy.fogpier.com/"
+    },
+    {
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "author": "hvp1621",
+      "score": 166,
+      "comments": 63,
+      "url": "https://arxiv.org/abs/2611.27425"
+    }
+  ]
+}
