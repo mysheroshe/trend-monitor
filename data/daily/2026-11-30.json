@@ -1,0 +1,134 @@
+{
+  "date": "2026-11-30",
+  "timestamp": "2026-11-30T21:18:47.620677-08:00",
+  "product_hunt": [
+    {
+      "name": "Trophy 2.0",
+      "tagline": "AI lifecycle marketing agents for consumer apps",
+      "link": "https://www.producthunt.com/products/trophy-1-0"
+    },
+    {
+      "name": "AdCtrl",
+      "tagline": "The ad agency inside your AI.",
+      "link": "https://www.producthunt.com/products/adctrl"
+    },
+    {
+      "name": "August Cyber",
+      "tagline": "Find and fix real security bugs in your software",
+      "link": "https://www.producthunt.com/products/august-cyber"
+    },
+    {
+      "name": "fastn",
+      "tagline": "AI agents build integrations your customers can customize",
+      "link": "https://www.producthunt.com/products/fastn-ai"
+    },
+    {
+      "name": "MAI Cyber 2 Flash",
+      "tagline": "Microsoft’s low-cost security AI with a 1M-token context",
+      "link": "https://www.producthunt.com/products/mai-image-2-3"
+    }
+  ],
+  "toolify": [],
+  "ai_tools": [],
+  "chrome_extensions": [
+    {
+      "name": "PiP Pro: Picture-in-Picture productivity tools",
+      "description": "Picture-in-Picture productivity boosting tools. Stream tab contents or take notes- always on top. Stop tab-switching, start working.",
+      "users": "2,000 users",
+      "rating": "3.8/5.0",
+      "link": "https://chromewebstore.google.com/detail/pip-pro-picture-in-pictur/jgicglkgkeagfglifmofmnongfnpbkjc"
+    },
+    {
+      "name": "CPQ Productivity Tools",
+      "description": "On-demand Oracle CPQ tools: Pipeline Viewer, GET-only REST APIs, admin, BOM validation, quote debugging, and BML search.",
+      "users": "436 users",
+      "rating": "5/5.0",
+      "link": "https://chromewebstore.google.com/detail/cpq-productivity-tools/cclcmepgialdphibhiemcncjkcebopba"
+    },
+    {
+      "name": "Website Blocker — Block Sites, Focus Timer & Productivity Tools",
+      "description": "Block distracting websites, schedule focus sessions, and boost productivity. Keyword blocking, profiles, Pomodoro timer & more.",
+      "users": "30,000 users",
+      "rating": "4.8/5.0",
+      "link": "https://chromewebstore.google.com/detail/website-blocker-%E2%80%94-block-s/kniediipngcpmbmpeacaoinhoeipfina"
+    },
+    {
+      "name": "Seller Utilities - Productivity Tools for Amazon Sellers",
+      "description": "Productivity tools for Amazon Seller Central.",
+      "users": "3,000 users",
+      "rating": "5/5.0",
+      "link": "https://chromewebstore.google.com/detail/seller-utilities-producti/giemlimlagcjbnoinmedklabpcclbapb"
+    },
+    {
+      "name": "Zorga Productivity Tools",
+      "description": "Start your day right with a guided morning routine, task prioritizer, focus sessions and pomodoro timer.",
+      "users": "12 users",
+      "rating": "5/5.0",
+      "link": "https://chromewebstore.google.com/detail/zorga-productivity-tools/nbihkalndpfecnkjkcgphjglefefjgbk"
+    }
+  ],
+  "github_trending": [
+    {
+      "name": "elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "today_stars": "1,516 stars today"
+    },
+    {
+      "name": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "today_stars": "911 stars today"
+    },
+    {
+      "name": "HKUDS/CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
+      "today_stars": "723 stars today"
+    },
+    {
+      "name": "jingyaogong/minimind",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "today_stars": "681 stars today"
+    },
+    {
+      "name": "cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "today_stars": "247 stars today"
+    }
+  ],
+  "hacker_news": [
+    {
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "author": "nwcs",
+      "score": 438,
+      "comments": 265,
+      "url": "https://cirg.org/statements/1/"
+    },
+    {
+      "title": "Best Buy will officially sell physical media in stores again",
+      "author": "kartik147",
+      "score": 302,
+      "comments": 193,
+      "url": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/"
+    },
+    {
+      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+      "author": "Skrillor",
+      "score": 217,
+      "comments": 103,
+      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf"
+    },
+    {
+      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+      "author": "reddmachine",
+      "score": 36,
+      "comments": 10,
+      "url": "https://blog.cloudflare.com/open-clairic/"
+    },
+    {
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "author": "Vxtzq",
+      "score": 379,
+      "comments": 143,
+      "url": "https://www.crowdgpt.net/"
+    }
+  ]
+}
