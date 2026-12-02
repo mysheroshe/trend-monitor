@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-02",
+  "timestamp": "2026-12-02T04:47:16.591297-08:00",
+  "product_hunt": [
+    {
+      "name": "MacRelay",
+      "tagline": "Notifications you can finish, not just read",
+      "link": "https://www.producthunt.com/products/macrelay"
+    },
+    {
+      "name": "GWork",
+      "tagline": "A safe way to bring AI to employees where they already work",
+      "link": "https://www.producthunt.com/products/gptbots-ai"
+    },
+    {
+      "name": "Landbase",
+      "tagline": "Go beyond web search with business data built for AI agents.",
+      "link": "https://www.producthunt.com/products/landbase"
+    },
+    {
+      "name": "readywhen",
+      "tagline": "Your personal assistant on your phone",
+      "link": "https://www.producthunt.com/products/readywhen"
+    },
+    {
+      "name": "Thrivea",
+      "tagline": "Free hiring for startups, HR for every day after",
+      "link": "https://www.producthunt.com/products/thrivea"
+    }
+  ],
+  "toolify": [],
+  "ai_tools": [],
+  "chrome_extensions": [
+    {
+      "name": "HARPA AI: Web Automation with ChatGPT, Claude, Gemini, Grok",
+      "description": "Free AI sidebar with ChatGPT, Claude, Gemini & DeepSeek. 100+ commands to automate, monitor prices, summarize & write.",
+      "users": "400,000 users",
+      "rating": "4.5/5.0",
+      "link": "https://chromewebstore.google.com/detail/harpa-ai-web-automation-w/eanggfilgoajaocelnaflolkadkeghjp"
+    },
+    {
+      "name": "Monica: All-In-One AI Assist & Smartest  AI Agent",
+      "description": "One stop AI Assistant with GPT, Claude, Gemini: Chat, Write, Translate, Search, Summarize, image generator, video generation",
+      "users": "N/A",
+      "rating": "4.8/5.0",
+      "link": "https://chromewebstore.google.com/detail/monica-all-in-one-ai-assi/ofpnmcalabcbjgholdjcjblkibolbppb"
+    },
+    {
+      "name": "Kiwi Tab - New Tab Page with Widgets & AI",
+      "description": "A modern homescreen with widgets, AI search, Live Backgrounds and more",
+      "users": "98 users",
+      "rating": "5/5.0",
+      "link": "https://chromewebstore.google.com/detail/kiwi-tab-new-tab-page-wit/eejoooaokbndcbilebhdhaedjcebloom"
+    },
+    {
+      "name": "GPTZero: AI Detection & Writing Replay",
+      "description": "Bring AI detection, citation checks, live essay feedback, and writing replays directly into Google Docs and your workflow.",
+      "users": "500,000 users",
+      "rating": "4.5/5.0",
+      "link": "https://chromewebstore.google.com/detail/gptzero-ai-detection-writ/kgobeoibakoahbfnlficpmibdbkdchap"
+    },
+    {
+      "name": "NaturalReader - AI Text to Speech",
+      "description": "NaturalReader reads text aloud on the pages you browse, including emails, online documents, PDFs and ebooks.",
+      "users": "900,000 users",
+      "rating": "4.1/5.0",
+      "link": "https://chromewebstore.google.com/detail/naturalreader-ai-text-to/kohfgcgbkjodfcfkcackpagifgbcmimk"
+    }
+  ],
+  "github_trending": [
+    {
+      "name": "elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "today_stars": "1,593 stars today"
+    },
+    {
+      "name": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "today_stars": "975 stars today"
+    },
+    {
+      "name": "HKUDS/CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
+      "today_stars": "578 stars today"
+    },
+    {
+      "name": "jingyaogong/minimind",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "today_stars": "557 stars today"
+    },
+    {
+      "name": "cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "today_stars": "232 stars today"
+    }
+  ],
+  "hacker_news": [
+    {
+      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "author": "estebandalelr",
+      "score": 234,
+      "comments": 52,
+      "url": "https://deepmind.google/models/gemma/cellgemma/"
+    },
+    {
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "author": "mtw14",
+      "score": 1561,
+      "comments": 617,
+      "url": "https://www.aboutamazon.com/amazon-ergo"
+    },
+    {
+      "title": "TinyGo 0.45.0",
+      "author": "iaaan",
+      "score": 207,
+      "comments": 23,
+      "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0"
+    },
+    {
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "author": "gmays",
+      "score": 289,
+      "comments": 149,
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+    },
+    {
+      "title": "OpenMono: The open-source mono font",
+      "author": "hn-aarvin",
+      "score": 237,
+      "comments": 71,
+      "url": "https://openmono.com/"
+    }
+  ]
+}
