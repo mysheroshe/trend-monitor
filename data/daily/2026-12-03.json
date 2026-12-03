@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-03",
+  "timestamp": "2026-12-03T08:58:51.775204-08:00",
+  "product_hunt": [
+    {
+      "name": "hiCreator",
+      "tagline": "Turn a product link into a signed influencer campaign",
+      "link": "https://www.producthunt.com/products/hicreator"
+    },
+    {
+      "name": "Backdrop",
+      "tagline": "Create AI coworkers for any workflow",
+      "link": "https://www.producthunt.com/products/backdrop"
+    },
+    {
+      "name": "Wiro AI",
+      "tagline": "AI agents with their own computer do the work you outsource",
+      "link": "https://www.producthunt.com/products/wiro-ai"
+    },
+    {
+      "name": "Capstacker",
+      "tagline": "Hire execs and senior talent. Pay on results.",
+      "link": "https://www.producthunt.com/products/capstacker"
+    },
+    {
+      "name": "Dark Studio",
+      "tagline": "Turns AI agents into skilled video editors",
+      "link": "https://www.producthunt.com/products/dark-studio"
+    }
+  ],
+  "toolify": [],
+  "ai_tools": [],
+  "chrome_extensions": [
+    {
+      "name": "Compose AI: AI-powered Writing Tool",
+      "description": "Accelerate your writing with AI",
+      "users": "300,000 users",
+      "rating": "3.8/5.0",
+      "link": "https://chromewebstore.google.com/detail/compose-ai-ai-powered-wri/ddlbpiadoechcolndfeaonajmngmhblj"
+    },
+    {
+      "name": "Quillbot: AI Writing Assistant with Humanizer, Paraphraser & AI Detector",
+      "description": "Improve your writing - Detect and Humanize AI content, create images, Paraphrase, Check Grammar, AI Chat, and more!",
+      "users": "6,000,000 users",
+      "rating": "4.7/5.0",
+      "link": "https://chromewebstore.google.com/detail/quillbot-ai-writing-assis/iidnbdjijdkbmajdffnidomddglmieko"
+    },
+    {
+      "name": "Grammarly: AI Writing Assistant and Grammar Checker App",
+      "description": "Grammarly for Chrome helps you write with confidence. Get AI support for grammar, clarity, and tone, from first draft to final edit.",
+      "users": "40,000,000 users",
+      "rating": "3.9/5.0",
+      "link": "https://chromewebstore.google.com/detail/grammarly-ai-writing-assi/kbfnbcaeplbcioakkpcpgfkobkghlhen"
+    },
+    {
+      "name": "WritePro AI: 50+ AI Writing Tools, Free AI Detector & Grammar Check",
+      "description": "AI writing assistant for emails, blogs, SEO and social media with AI detector and grammar check.",
+      "users": "279 users",
+      "rating": "4.9/5.0",
+      "link": "https://chromewebstore.google.com/detail/writepro-ai-50+-ai-writin/apdcmpdaikhdnelhamcmfdphokkgppie"
+    },
+    {
+      "name": "AI Writing Generator: AIFreeBox",
+      "description": "Free AI Writing Generator: Create content instantly. Transform blogs, emails, and marketing copy with AI-powered writing tools.",
+      "users": "2,000 users",
+      "rating": "5/5.0",
+      "link": "https://chromewebstore.google.com/detail/ai-writing-generator-aifr/pkpcgkdoppebhnlneefdgncjlgjfngci"
+    }
+  ],
+  "github_trending": [
+    {
+      "name": "elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "today_stars": "1,418 stars today"
+    },
+    {
+      "name": "obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "today_stars": "906 stars today"
+    },
+    {
+      "name": "HKUDS/CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
+      "today_stars": "588 stars today"
+    },
+    {
+      "name": "jingyaogong/minimind",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "today_stars": "512 stars today"
+    },
+    {
+      "name": "cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "today_stars": "287 stars today"
+    }
+  ],
+  "hacker_news": [
+    {
+      "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
+      "author": "randycupertino",
+      "score": 271,
+      "comments": 89,
+      "url": "https://www.grilled.media/feed-a-bee/"
+    },
+    {
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "author": "jupenur",
+      "score": 464,
+      "comments": 226,
+      "url": "https://blog.cloudflare.com/project-quantum-leap/"
+    },
+    {
+      "title": "Laravel for COBOL",
+      "author": "choult",
+      "score": 30,
+      "comments": 4,
+      "url": "https://github.com/pihedy/laravel-cobol"
+    },
+    {
+      "title": "Transferring Human Thoughts into Qwen",
+      "author": "pioborgelt",
+      "score": 107,
+      "comments": 40,
+      "url": "https://ruxytrace.com/research/thought-transfer/"
+    },
+    {
+      "title": "Introducing MiniMax M4",
+      "author": "cmrdporcupine",
+      "score": 27,
+      "comments": 3,
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+    }
+  ]
+}
