@@ -89,6 +89,7 @@
     "pdf-editing": "WATCH",
     "pdf-extraction": "WATCH",
     "pdf-general": "WATCH",
+    "pdf-generation": "WATCH",
     "pdf-translation": "WATCH",
     "presentation-general": "WATCH",
     "prompt-changing": "WATCH",
@@ -99,6 +100,7 @@
     "prompt-enhancement": "WATCH",
     "prompt-generation": "TEST",
     "qr-checking": "WATCH",
+    "qr-generation": "WATCH",
     "resume-finding": "WATCH",
     "resume-general": "TEST",
     "resume-planning": "TEST",
@@ -127,6 +129,7 @@
     "single-code-general-09d3efc0ab": "TEST",
     "single-code-general-0d5748fc91": "TEST",
     "single-code-general-0df49ff70b": "TEST",
+    "single-code-general-0ee5039101": "TEST",
     "single-code-general-0f33348a33": "TEST",
     "single-code-general-11dd70964b": "TEST",
     "single-code-general-12d83eaf29": "TEST",
@@ -246,6 +249,7 @@
     "single-code-general-77af24bf7d": "TEST",
     "single-code-general-781b4ea1d8": "TEST",
     "single-code-general-7864880f32": "TEST",
+    "single-code-general-78c97cda1d": "TEST",
     "single-code-general-7bd94240f4": "TEST",
     "single-code-general-7c83f4bd7a": "TEST",
     "single-code-general-7cee481d0c": "TEST",
@@ -267,6 +271,7 @@
     "single-code-general-90f9dbd619": "TEST",
     "single-code-general-91a78cd2b6": "TEST",
     "single-code-general-91b4cf114c": "TEST",
+    "single-code-general-93df14617c": "TEST",
     "single-code-general-9424ac79de": "TEST",
     "single-code-general-964e0fda70": "TEST",
     "single-code-general-97bb2f6e6b": "TEST",
@@ -395,6 +400,7 @@
     "single-general-analysis-afbc2bf2c8": "WATCH",
     "single-general-analysis-da35c3cc62": "WATCH",
     "single-general-changing-d9e68e8230": "WATCH",
+    "single-general-checking-04dfd7af12": "WATCH",
     "single-general-checking-089e583448": "WATCH",
     "single-general-checking-1590de9948": "WATCH",
     "single-general-checking-21bccc79ce": "WATCH",
@@ -483,6 +489,7 @@
     "single-general-directory-156d3c2a2f": "WATCH",
     "single-general-directory-1832718d7c": "WATCH",
     "single-general-directory-185fef7a03": "WATCH",
+    "single-general-directory-191065911a": "WATCH",
     "single-general-directory-19bfb6b23b": "WATCH",
     "single-general-directory-1a39c94023": "WATCH",
     "single-general-directory-1bfe15d9b6": "WATCH",
@@ -507,6 +514,7 @@
     "single-general-directory-2b48ff2c2f": "WATCH",
     "single-general-directory-2b6c4ace70": "WATCH",
     "single-general-directory-2fc5dd061c": "WATCH",
+    "single-general-directory-2fdbc7cf4b": "WATCH",
     "single-general-directory-302e8c18fb": "WATCH",
     "single-general-directory-318a1421ae": "WATCH",
     "single-general-directory-32c6abb180": "WATCH",
@@ -525,6 +533,7 @@
     "single-general-directory-3e1df2be43": "WATCH",
     "single-general-directory-3f8e8c00a0": "WATCH",
     "single-general-directory-448dacbd98": "WATCH",
+    "single-general-directory-449a32346b": "WATCH",
     "single-general-directory-47715896ad": "WATCH",
     "single-general-directory-48a766aab3": "WATCH",
     "single-general-directory-4928016aa1": "WATCH",
@@ -540,6 +549,7 @@
     "single-general-directory-5347691dac": "WATCH",
     "single-general-directory-551e1e05cd": "WATCH",
     "single-general-directory-56c61801b2": "WATCH",
+    "single-general-directory-5752aa5fd6": "WATCH",
     "single-general-directory-57d69056ba": "WATCH",
     "single-general-directory-59eb9b89fc": "WATCH",
     "single-general-directory-5abee22523": "WATCH",
@@ -558,6 +568,7 @@
     "single-general-directory-6b5833d180": "WATCH",
     "single-general-directory-6b82b3b2a2": "WATCH",
     "single-general-directory-6c657bc65f": "WATCH",
+    "single-general-directory-6d81f70d26": "WATCH",
     "single-general-directory-6e1d792a5f": "WATCH",
     "single-general-directory-6f9c5579fa": "WATCH",
     "single-general-directory-6fc728db7d": "WATCH",
@@ -634,6 +645,7 @@
     "single-general-directory-bb4174f8ee": "WATCH",
     "single-general-directory-bb595db4c1": "WATCH",
     "single-general-directory-bb9de1e0b8": "WATCH",
+    "single-general-directory-bbad728e4b": "WATCH",
     "single-general-directory-bbfcf6fefe": "WATCH",
     "single-general-directory-bc439987dd": "WATCH",
     "single-general-directory-beacac7197": "WATCH",
@@ -643,6 +655,7 @@
     "single-general-directory-c57c2abec0": "WATCH",
     "single-general-directory-c674eb7d84": "WATCH",
     "single-general-directory-c7d4a63066": "WATCH",
+    "single-general-directory-c9563ced22": "WATCH",
     "single-general-directory-cbff563e36": "WATCH",
     "single-general-directory-cc8b719fcd": "WATCH",
     "single-general-directory-ccf0d7e75a": "WATCH",
@@ -658,6 +671,7 @@
     "single-general-directory-d4d0c19ad7": "WATCH",
     "single-general-directory-d778b05be1": "WATCH",
     "single-general-directory-d9397d9ac9": "WATCH",
+    "single-general-directory-d93f151ef5": "WATCH",
     "single-general-directory-d9e68e8230": "WATCH",
     "single-general-directory-db4baacb8d": "WATCH",
     "single-general-directory-db820df1ad": "WATCH",
@@ -668,6 +682,7 @@
     "single-general-directory-e003811c0f": "WATCH",
     "single-general-directory-e0078b4383": "WATCH",
     "single-general-directory-e1e73e6336": "WATCH",
+    "single-general-directory-e3df3b56d8": "WATCH",
     "single-general-directory-e44643a35f": "WATCH",
     "single-general-directory-e45cd45399": "WATCH",
     "single-general-directory-e54a6a3b68": "WATCH",
@@ -739,6 +754,7 @@
     "single-general-finding-fa2fe5cbb5": "WATCH",
     "single-general-formatting-7487c4573c": "WATCH",
     "single-general-general-00f2f2100b": "WATCH",
+    "single-general-general-0166d306e0": "TEST",
     "single-general-general-0287e71a24": "WATCH",
     "single-general-general-038d7b3f61": "WATCH",
     "single-general-general-0425ff3f8f": "WATCH",
@@ -753,6 +769,7 @@
     "single-general-general-0bbc72f738": "TEST",
     "single-general-general-0c3637eaca": "WATCH",
     "single-general-general-0c58da9d57": "WATCH",
+    "single-general-general-0d9361ac17": "WATCH",
     "single-general-general-0f718d00f3": "WATCH",
     "single-general-general-106859282b": "WATCH",
     "single-general-general-10b532c648": "WATCH",
@@ -810,6 +827,7 @@
     "single-general-general-469798423e": "WATCH",
     "single-general-general-469a3db8f8": "WATCH",
     "single-general-general-481e864429": "WATCH",
+    "single-general-general-4852b37f8d": "TEST",
     "single-general-general-48b4bfba20": "WATCH",
     "single-general-general-4a5bc4fa11": "WATCH",
     "single-general-general-4bd99323e9": "WATCH",
@@ -817,6 +835,7 @@
     "single-general-general-4e9377cd36": "WATCH",
     "single-general-general-4f5bee1def": "TEST",
     "single-general-general-50845ca9fb": "WATCH",
+    "single-general-general-51da088a2d": "TEST",
     "single-general-general-51e9f4f78b": "TEST",
     "single-general-general-5331798a44": "WATCH",
     "single-general-general-538d188d40": "WATCH",
@@ -867,6 +886,7 @@
     "single-general-general-81af806e23": "WATCH",
     "single-general-general-81c1333264": "WATCH",
     "single-general-general-81db00f0af": "WATCH",
+    "single-general-general-8231630c26": "TEST",
     "single-general-general-827ed07c36": "WATCH",
     "single-general-general-84425a45e0": "WATCH",
     "single-general-general-8801d44b7d": "WATCH",
@@ -892,6 +912,7 @@
     "single-general-general-9bb68e0ac6": "WATCH",
     "single-general-general-9bd527b112": "TEST",
     "single-general-general-9c011196b0": "WATCH",
+    "single-general-general-9c959fddf4": "WATCH",
     "single-general-general-9dced729dd": "WATCH",
     "single-general-general-9e72667420": "TEST",
     "single-general-general-9ee90e791f": "WATCH",
@@ -919,9 +940,11 @@
     "single-general-general-b7b4e44e38": "WATCH",
     "single-general-general-b80d5dc1f8": "TEST",
     "single-general-general-b9e45eb43e": "TEST",
+    "single-general-general-bc2603470a": "WATCH",
     "single-general-general-bd368af9d3": "WATCH",
     "single-general-general-bdf5a8ef1a": "WATCH",
     "single-general-general-bf543fe30a": "WATCH",
+    "single-general-general-bfde9012a2": "WATCH",
     "single-general-general-c0be90afcc": "WATCH",
     "single-general-general-c194945c0b": "TEST",
     "single-general-general-c503011537": "TEST",
@@ -1102,7 +1125,7 @@
     "video-directory": "WATCH",
     "video-editing": "WATCH",
     "video-enhancement": "WATCH",
-    "video-general": "WATCH",
+    "video-general": "TEST",
     "video-generation": "WATCH",
     "video-planning": "WATCH",
     "video-removal": "WATCH",
@@ -1123,7 +1146,7 @@
     "website-writing": "TEST"
   },
   "records": {},
-  "updated_at": "2026-12-03T08:58:52-08:00",
+  "updated_at": "2026-12-04T14:15:54-08:00",
   "verdict_history": [
     {
       "cluster_id": "single-general-finding-6cc1cae61f",
@@ -9293,6 +9316,174 @@
       "new_verdict": "WATCH",
       "previous_verdict": null,
       "reason": "low operating cost; no demand proof yet for a search-led or unclear channel"
+    },
+    {
+      "cluster_id": "single-code-general-0ee5039101",
+      "date": "2026-12-04",
+      "new_verdict": "TEST",
+      "previous_verdict": null,
+      "reason": "strong solo-builder fit (91/100); PLATFORM_MARKETPLACE acquisition fits this user (STRONG)"
+    },
+    {
+      "cluster_id": "single-code-general-93df14617c",
+      "date": "2026-12-04",
+      "new_verdict": "TEST",
+      "previous_verdict": null,
+      "reason": "strong solo-builder fit (91/100); PLATFORM_MARKETPLACE acquisition fits this user (STRONG)"
+    },
+    {
+      "cluster_id": "single-general-directory-2fdbc7cf4b",
+      "date": "2026-12-04",
+      "new_verdict": "WATCH",
+      "previous_verdict": null,
+      "reason": "strong solo-builder fit (83/100); low operating cost"
+    },
+    {
+      "cluster_id": "single-general-directory-5752aa5fd6",
+      "date": "2026-12-04",
+      "new_verdict": "WATCH",
+      "previous_verdict": null,
+      "reason": "strong solo-builder fit (83/100); low operating cost"
+    },
+    {
+      "cluster_id": "single-general-directory-c9563ced22",
+      "date": "2026-12-04",
+      "new_verdict": "WATCH",
+      "previous_verdict": null,
+      "reason": "strong solo-builder fit (83/100); low operating cost"
+    },
+    {
+      "cluster_id": "video-general",
+      "date": "2026-12-04",
+      "new_verdict": "TEST",
+      "previous_verdict": "WATCH",
+      "reason": "strong solo-builder fit (77/100); PLATFORM_MARKETPLACE acquisition fits this user (STRONG)"
+    },
+    {
+      "cluster_id": "single-general-directory-449a32346b",
+      "date": "2026-12-04",
+      "new_verdict": "WATCH",
+      "previous_verdict": null,
+      "reason": "strong solo-builder fit (82/100); low operating cost"
+    },
+    {
+      "cluster_id": "pdf-generation",
+      "date": "2026-12-04",
+      "new_verdict": "WATCH",
+      "previous_verdict": null,
+      "reason": "strong solo-builder fit (82/100); SEO acquisition fits this user (MEDIUM)"
+    },
+    {
+      "cluster_id": "single-general-directory-6d81f70d26",
+      "date": "2026-12-04",
+      "new_verdict": "WATCH",
+      "previous_verdict": null,
+      "reason": "strong solo-builder fit (80/100); low operating cost"
+    },
+    {
+      "cluster_id": "single-general-directory-bbad728e4b",
+      "date": "2026-12-04",
+      "new_verdict": "WATCH",
+      "previous_verdict": null,
+      "reason": "strong solo-builder fit (81/100); low operating cost"
+    },
+    {
+      "cluster_id": "single-general-directory-d93f151ef5",
+      "date": "2026-12-04",
+      "new_verdict": "WATCH",
+      "previous_verdict": null,
+      "reason": "strong solo-builder fit (81/100); low operating cost"
+    },
+    {
+      "cluster_id": "single-general-directory-e3df3b56d8",
+      "date": "2026-12-04",
+      "new_verdict": "WATCH",
+      "previous_verdict": null,
+      "reason": "strong solo-builder fit (79/100); SEO acquisition fits this user (MEDIUM)"
+    },
+    {
+      "cluster_id": "single-general-general-0d9361ac17",
+      "date": "2026-12-04",
+      "new_verdict": "WATCH",
+      "previous_verdict": null,
+      "reason": "strong solo-builder fit (77/100); low operating cost"
+    },
+    {
+      "cluster_id": "qr-generation",
+      "date": "2026-12-04",
+      "new_verdict": "WATCH",
+      "previous_verdict": null,
+      "reason": "strong solo-builder fit (79/100); SEO acquisition fits this user (MEDIUM)"
+    },
+    {
+      "cluster_id": "single-general-directory-191065911a",
+      "date": "2026-12-04",
+      "new_verdict": "WATCH",
+      "previous_verdict": null,
+      "reason": "strong solo-builder fit (78/100); SEO acquisition fits this user (MEDIUM)"
+    },
+    {
+      "cluster_id": "single-general-checking-04dfd7af12",
+      "date": "2026-12-04",
+      "new_verdict": "WATCH",
+      "previous_verdict": null,
+      "reason": "SEO acquisition fits this user (MEDIUM); low operating cost"
+    },
+    {
+      "cluster_id": "single-general-general-9c959fddf4",
+      "date": "2026-12-04",
+      "new_verdict": "WATCH",
+      "previous_verdict": null,
+      "reason": "low operating cost; no demand proof yet for a search-led or unclear channel"
+    },
+    {
+      "cluster_id": "single-general-general-bc2603470a",
+      "date": "2026-12-04",
+      "new_verdict": "WATCH",
+      "previous_verdict": null,
+      "reason": "low operating cost; no demand proof yet for a search-led or unclear channel"
+    },
+    {
+      "cluster_id": "single-general-general-bfde9012a2",
+      "date": "2026-12-04",
+      "new_verdict": "WATCH",
+      "previous_verdict": null,
+      "reason": "low operating cost; no demand proof yet for a search-led or unclear channel"
+    },
+    {
+      "cluster_id": "single-code-general-78c97cda1d",
+      "date": "2026-12-04",
+      "new_verdict": "TEST",
+      "previous_verdict": null,
+      "reason": "strong solo-builder fit (75/100); COMMUNITY acquisition fits this user (MEDIUM)"
+    },
+    {
+      "cluster_id": "single-general-general-0166d306e0",
+      "date": "2026-12-04",
+      "new_verdict": "TEST",
+      "previous_verdict": null,
+      "reason": "COMMUNITY acquisition fits this user (MEDIUM); low operating cost"
+    },
+    {
+      "cluster_id": "single-general-general-4852b37f8d",
+      "date": "2026-12-04",
+      "new_verdict": "TEST",
+      "previous_verdict": null,
+      "reason": "COMMUNITY acquisition fits this user (MEDIUM); low operating cost"
+    },
+    {
+      "cluster_id": "single-general-general-51da088a2d",
+      "date": "2026-12-04",
+      "new_verdict": "TEST",
+      "previous_verdict": null,
+      "reason": "COMMUNITY acquisition fits this user (MEDIUM); low operating cost"
+    },
+    {
+      "cluster_id": "single-general-general-8231630c26",
+      "date": "2026-12-04",
+      "new_verdict": "TEST",
+      "previous_verdict": null,
+      "reason": "COMMUNITY acquisition fits this user (MEDIUM); low operating cost"
     }
   ],
   "version": 1

@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-04",
+  "timestamp": "2026-12-04T14:15:53.553786-08:00",
+  "product_hunt": [
+    {
+      "name": "Zeniscan",
+      "tagline": "Accessibility risk scan & AI agent readiness, in 5 minutes",
+      "link": "https://www.producthunt.com/products/zeniscan"
+    },
+    {
+      "name": "Laravel Rust",
+      "tagline": "Laravel's full-stack framework, reimagined in Rust",
+      "link": "https://www.producthunt.com/products/laravel-framework"
+    },
+    {
+      "name": "SoduWork",
+      "tagline": "AI that works for every role",
+      "link": "https://www.producthunt.com/products/soduwork"
+    },
+    {
+      "name": "finerd split",
+      "tagline": "An AI agent for splitting expenses in your group chat",
+      "link": "https://www.producthunt.com/products/finerd-split"
+    },
+    {
+      "name": "Otari by Mozilla AI",
+      "tagline": "Every model and tool your agents need",
+      "link": "https://www.producthunt.com/products/mozilla-ai"
+    }
+  ],
+  "toolify": [],
+  "ai_tools": [],
+  "chrome_extensions": [
+    {
+      "name": "Compose AI: AI-powered Writing Tool",
+      "description": "Accelerate your writing with AI",
+      "users": "N/A",
+      "rating": "3.8/5.0",
+      "link": "https://chromewebstore.google.com/detail/compose-ai-ai-powered-wri/ddlbpiadoechcolndfeaonajmngmhblj"
+    },
+    {
+      "name": "Quillbot: AI Writing Assistant with Humanizer, Paraphraser & AI Detector",
+      "description": "Improve your writing - Detect and Humanize AI content, create images, Paraphrase, Check Grammar, AI Chat, and more!",
+      "users": "N/A",
+      "rating": "4.7/5.0",
+      "link": "https://chromewebstore.google.com/detail/quillbot-ai-writing-assis/iidnbdjijdkbmajdffnidomddglmieko"
+    },
+    {
+      "name": "Grammarly: AI Writing Assistant and Grammar Checker App",
+      "description": "Grammarly for Chrome helps you write with confidence. Get AI support for grammar, clarity, and tone, from first draft to final edit.",
+      "users": "N/A",
+      "rating": "3.9/5.0",
+      "link": "https://chromewebstore.google.com/detail/grammarly-ai-writing-assi/kbfnbcaeplbcioakkpcpgfkobkghlhen"
+    },
+    {
+      "name": "WritePro AI: 50+ AI Writing Tools, Free AI Detector & Grammar Check",
+      "description": "AI writing assistant for emails, blogs, SEO and social media with AI detector and grammar check.",
+      "users": "N/A",
+      "rating": "4.9/5.0",
+      "link": "https://chromewebstore.google.com/detail/writepro-ai-50+-ai-writin/apdcmpdaikhdnelhamcmfdphokkgppie"
+    },
+    {
+      "name": "AI Writing Generator: AIFreeBox",
+      "description": "Free AI Writing Generator: Create content instantly. Transform blogs, emails, and marketing copy with AI-powered writing tools.",
+      "users": "N/A",
+      "rating": "5/5.0",
+      "link": "https://chromewebstore.google.com/detail/ai-writing-generator-aifr/pkpcgkdoppebhnlneefdgncjlgjfngci"
+    }
+  ],
+  "github_trending": [
+    {
+      "name": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "today_stars": "743 stars today"
+    },
+    {
+      "name": "bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "today_stars": "47 stars today"
+    },
+    {
+      "name": "thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "today_stars": "222 stars today"
+    },
+    {
+      "name": "andrewyng/openworker",
+      "description": "无描述",
+      "today_stars": "291 stars today"
+    },
+    {
+      "name": "Universidade-Livre/ciencia-da-computacao",
+      "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+      "today_stars": "58 stars today"
+    }
+  ],
+  "hacker_news": [
+    {
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "author": "cbeuw",
+      "score": 630,
+      "comments": 440,
+      "url": "https://an.dywa.ng/ecc.html"
+    },
+    {
+      "title": "Claude still falls for old jailbreak exploits",
+      "author": "speckx",
+      "score": 218,
+      "comments": 110,
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security"
+    },
+    {
+      "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+      "author": "gnabgib",
+      "score": 156,
+      "comments": 46,
+      "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/"
+    },
+    {
+      "title": "Into which trinitarian heresy hath ye fallen?",
+      "author": "rachelshu",
+      "score": 240,
+      "comments": 157,
+      "url": "https://blesswrong.com"
+    },
+    {
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "author": "kls0e",
+      "score": 295,
+      "comments": 122,
+      "url": "https://cleanyour.tv"
+    }
+  ]
+}
