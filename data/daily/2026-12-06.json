@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-06",
+  "timestamp": "2026-12-06T14:10:52.247955-08:00",
+  "product_hunt": [
+    {
+      "name": "Rex by Superlogical",
+      "tagline": "The magical, modern terminal",
+      "link": "https://www.producthunt.com/products/superlogical"
+    },
+    {
+      "name": "2026 Year in Code",
+      "tagline": "Your coding year summarized with GitHub Wrapped",
+      "link": "https://www.producthunt.com/products/2026-year-in-code"
+    },
+    {
+      "name": "HideTheRest",
+      "tagline": "Hide, blur or black out any part of your Mac screen.",
+      "link": "https://www.producthunt.com/products/hidetherest"
+    },
+    {
+      "name": "TixSight",
+      "tagline": "Know what your tickets are worth and when to sell",
+      "link": "https://www.producthunt.com/products/tixsight"
+    },
+    {
+      "name": "musicrank",
+      "tagline": "Every streaming chart, added up into one",
+      "link": "https://www.producthunt.com/products/musicrank"
+    }
+  ],
+  "toolify": [],
+  "ai_tools": [],
+  "chrome_extensions": [
+    {
+      "name": "Compose AI: AI-powered Writing Tool",
+      "description": "Accelerate your writing with AI",
+      "users": "N/A",
+      "rating": "3.8/5.0",
+      "link": "https://chromewebstore.google.com/detail/compose-ai-ai-powered-wri/ddlbpiadoechcolndfeaonajmngmhblj"
+    },
+    {
+      "name": "Quillbot: AI Writing Assistant with Humanizer, Paraphraser & AI Detector",
+      "description": "Improve your writing - Detect and Humanize AI content, create images, Paraphrase, Check Grammar, AI Chat, and more!",
+      "users": "6,000,000 users",
+      "rating": "4.7/5.0",
+      "link": "https://chromewebstore.google.com/detail/quillbot-ai-writing-assis/iidnbdjijdkbmajdffnidomddglmieko"
+    },
+    {
+      "name": "Grammarly: AI Writing Assistant and Grammar Checker App",
+      "description": "Grammarly for Chrome helps you write with confidence. Get AI support for grammar, clarity, and tone, from first draft to final edit.",
+      "users": "N/A",
+      "rating": "3.9/5.0",
+      "link": "https://chromewebstore.google.com/detail/grammarly-ai-writing-assi/kbfnbcaeplbcioakkpcpgfkobkghlhen"
+    },
+    {
+      "name": "WritePro AI: 50+ AI Writing Tools, Free AI Detector & Grammar Check",
+      "description": "AI writing assistant for emails, blogs, SEO and social media with AI detector and grammar check.",
+      "users": "289 users",
+      "rating": "4.9/5.0",
+      "link": "https://chromewebstore.google.com/detail/writepro-ai-50+-ai-writin/apdcmpdaikhdnelhamcmfdphokkgppie"
+    },
+    {
+      "name": "AI Writing Generator: AIFreeBox",
+      "description": "Free AI Writing Generator: Create content instantly. Transform blogs, emails, and marketing copy with AI-powered writing tools.",
+      "users": "2,000 users",
+      "rating": "5/5.0",
+      "link": "https://chromewebstore.google.com/detail/ai-writing-generator-aifr/pkpcgkdoppebhnlneefdgncjlgjfngci"
+    }
+  ],
+  "github_trending": [
+    {
+      "name": "Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "today_stars": "1,171 stars today"
+    },
+    {
+      "name": "bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "today_stars": "276 stars today"
+    },
+    {
+      "name": "andrewyng/openworker",
+      "description": "无描述",
+      "today_stars": "498 stars today"
+    },
+    {
+      "name": "jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "today_stars": "307 stars today"
+    },
+    {
+      "name": "Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "today_stars": "702 stars today"
+    }
+  ],
+  "hacker_news": [
+    {
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "author": "iamjs",
+      "score": 667,
+      "comments": 260,
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
+    },
+    {
+      "title": "Cracking the cryptogram in a Zürich law firm's window",
+      "author": "thetrustworthy",
+      "score": 341,
+      "comments": 58,
+      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/"
+    },
+    {
+      "title": "How fast can you break an elliptic curve?",
+      "author": "grittygrease",
+      "score": 175,
+      "comments": 51,
+      "url": "https://ecdlp.live/"
+    },
+    {
+      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "author": "cdrnsf",
+      "score": 192,
+      "comments": 95,
+      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi"
+    },
+    {
+      "title": "I randomly started caring about coconut water",
+      "author": "mcbobgorge",
+      "score": 211,
+      "comments": 136,
+      "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html"
+    }
+  ]
+}
