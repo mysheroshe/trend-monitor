@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-07",
+  "timestamp": "2026-12-07T19:54:04.972206-08:00",
+  "product_hunt": [
+    {
+      "name": "SubQ Savant",
+      "tagline": "A 4M-token reasoning model for long documents and code",
+      "link": "https://www.producthunt.com/products/subq-savant"
+    },
+    {
+      "name": "Opaline",
+      "tagline": "Local analytics for Claude Code, Codex and Antigravity",
+      "link": "https://www.producthunt.com/products/rudel"
+    },
+    {
+      "name": "Gemini 4 Live & Live Translate",
+      "tagline": "Faster live voice AI and speech translation in 70+ languages",
+      "link": "https://www.producthunt.com/products/gemini-6"
+    },
+    {
+      "name": "Featurebase",
+      "tagline": "All your customer-facing tools in one place",
+      "link": "https://www.producthunt.com/products/featurebase"
+    },
+    {
+      "name": "Cruise",
+      "tagline": "Open-source software factory: from ticket to reviewed PR",
+      "link": "https://www.producthunt.com/products/cruise-2"
+    }
+  ],
+  "toolify": [],
+  "ai_tools": [],
+  "chrome_extensions": [
+    {
+      "name": "PiP Pro: Picture-in-Picture productivity tools",
+      "description": "Picture-in-Picture productivity boosting tools. Stream tab contents or take notes- always on top. Stop tab-switching, start working.",
+      "users": "2,000 users",
+      "rating": "3.8/5.0",
+      "link": "https://chromewebstore.google.com/detail/pip-pro-picture-in-pictur/jgicglkgkeagfglifmofmnongfnpbkjc"
+    },
+    {
+      "name": "CPQ Productivity Tools",
+      "description": "On-demand Oracle CPQ tools: Pipeline Viewer, GET-only REST APIs, admin, BOM validation, quote debugging, and BML search.",
+      "users": "458 users",
+      "rating": "5/5.0",
+      "link": "https://chromewebstore.google.com/detail/cpq-productivity-tools/cclcmepgialdphibhiemcncjkcebopba"
+    },
+    {
+      "name": "Website Blocker — Block Sites, Focus Timer & Productivity Tools",
+      "description": "Block distracting websites, schedule focus sessions, and boost productivity. Keyword blocking, profiles, Pomodoro timer & more.",
+      "users": "N/A",
+      "rating": "4.8/5.0",
+      "link": "https://chromewebstore.google.com/detail/website-blocker-%E2%80%94-block-s/kniediipngcpmbmpeacaoinhoeipfina"
+    },
+    {
+      "name": "Seller Utilities - Productivity Tools for Amazon Sellers",
+      "description": "Productivity tools for Amazon Seller Central.",
+      "users": "N/A",
+      "rating": "5/5.0",
+      "link": "https://chromewebstore.google.com/detail/seller-utilities-producti/giemlimlagcjbnoinmedklabpcclbapb"
+    },
+    {
+      "name": "Zorga Productivity Tools",
+      "description": "Start your day right with a guided morning routine, task prioritizer, focus sessions and pomodoro timer.",
+      "users": "N/A",
+      "rating": "5/5.0",
+      "link": "https://chromewebstore.google.com/detail/zorga-productivity-tools/nbihkalndpfecnkjkcgphjglefefjgbk"
+    }
+  ],
+  "github_trending": [
+    {
+      "name": "RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "today_stars": "1,293 stars today"
+    },
+    {
+      "name": "Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "today_stars": "2,852 stars today"
+    },
+    {
+      "name": "bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "today_stars": "573 stars today"
+    },
+    {
+      "name": "thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "today_stars": "1,306 stars today"
+    },
+    {
+      "name": "Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "today_stars": "582 stars today"
+    }
+  ],
+  "hacker_news": [
+    {
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "author": "acossta",
+      "score": 447,
+      "comments": 102,
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3"
+    },
+    {
+      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "author": "wglb",
+      "score": 76,
+      "comments": 34,
+      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/"
+    },
+    {
+      "title": "Thank You HN: Six Years of Mathematics",
+      "author": "susam",
+      "score": 740,
+      "comments": 84,
+      "url": "https://news.ycombinator.com/item?id=50798828"
+    },
+    {
+      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+      "author": "lnyan",
+      "score": 38,
+      "comments": 2,
+      "url": "https://zhoujingyu.com/nedo/"
+    },
+    {
+      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+      "author": "talboren",
+      "score": 188,
+      "comments": 53,
+      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/"
+    }
+  ]
+}
