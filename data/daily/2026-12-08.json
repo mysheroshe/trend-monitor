@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-08",
+  "timestamp": "2026-12-08T17:05:28.795461-08:00",
+  "product_hunt": [
+    {
+      "name": "Trigger.dev: Agent observability",
+      "tagline": "See why your AI agent runs fail, then fix and replay them",
+      "link": "https://www.producthunt.com/products/trigger-dev"
+    },
+    {
+      "name": "Evals by Agnost AI",
+      "tagline": "Self-maintaining evals for your AI agents",
+      "link": "https://www.producthunt.com/products/agnost-ai"
+    },
+    {
+      "name": "Buffy by Freebuff",
+      "tagline": "Your 100% free, unlimited personal AI assistant",
+      "link": "https://www.producthunt.com/products/freebuff-2"
+    },
+    {
+      "name": "Pen Buddy",
+      "tagline": "Notes and study, rebuilt for the AI era",
+      "link": "https://www.producthunt.com/products/pen-buddy"
+    },
+    {
+      "name": "Loopback Inbox",
+      "tagline": "One inbox for every agent you run",
+      "link": "https://www.producthunt.com/products/loopback-inbox"
+    }
+  ],
+  "toolify": [
+    {
+      "name": "Stackie.AI",
+      "description": "A life logger for journaling, tracking habits, managing information, and AI-assisted learning.",
+      "category": "Just launched",
+      "link": "https://www.toolify.ai/tool/stackie-ai-notes-tracker-memo-more"
+    },
+    {
+      "name": "Freebeat Music Generator",
+      "description": "Freebeat AI Music Generator is an AI-powered music creation tool that lets users generate songs, instrumental tracks, voiceovers, and narration. Create music from text prompts with customizable styles and advanced AI music models, including Suno v6.",
+      "category": "Just launched",
+      "link": "https://www.toolify.ai/tool/freebeat-music-generator"
+    },
+    {
+      "name": "HappyWan API - 22% Off",
+      "description": "API platform for multimodal HappyWan video generation and editing",
+      "category": "Just launched",
+      "link": "https://www.toolify.ai/tool/happywan-api-22-off"
+    },
+    {
+      "name": "Folkbench",
+      "description": "Measure AI API relays in real-world use, then point Claude Code, Codex, and Gemini CLI at the route you pick.  Most “same model” API routes are not the same in practice. Folkbench publishes independent rankings for availability, latency, and coding-session cost, plus a degradation monitor that runs the same probes on every relay. Folkbench Switch is a free, open-source desktop app that saves a route once and points your coding tools at it—keys stay on your computer.",
+      "category": "Just launched",
+      "link": "https://www.toolify.ai/tool/folkbench"
+    },
+    {
+      "name": "Freebeat AI Influencer",
+      "description": "Freebeat AI Influencer Generator lets you create customizable virtual influencers with unique facial features, body types, hairstyles, and fashion styles. Bring your AI characters to life with dance and motion templates to generate ready-to-post social media videos.",
+      "category": "Just launched",
+      "link": "https://www.toolify.ai/tool/freebeat-ai-influencer"
+    }
+  ],
+  "ai_tools": [],
+  "chrome_extensions": [
+    {
+      "name": "CPQ Productivity Tools",
+      "description": "On-demand Oracle CPQ tools: Pipeline Viewer, GET-only REST APIs, admin, BOM validation, quote debugging, and BML search.",
+      "users": "469 users",
+      "rating": "5/5.0",
+      "link": "https://chromewebstore.google.com/detail/cpq-productivity-tools/cclcmepgialdphibhiemcncjkcebopba"
+    },
+    {
+      "name": "PiP Pro: Picture-in-Picture productivity tools",
+      "description": "Picture-in-Picture productivity boosting tools. Stream tab contents or take notes- always on top. Stop tab-switching, start working.",
+      "users": "N/A",
+      "rating": "3.8/5.0",
+      "link": "https://chromewebstore.google.com/detail/pip-pro-picture-in-pictur/jgicglkgkeagfglifmofmnongfnpbkjc"
+    },
+    {
+      "name": "Website Blocker — Block Sites, Focus Timer & Productivity Tools",
+      "description": "Block distracting websites, schedule focus sessions, and boost productivity. Keyword blocking, profiles, Pomodoro timer & more.",
+      "users": "N/A",
+      "rating": "4.8/5.0",
+      "link": "https://chromewebstore.google.com/detail/website-blocker-%E2%80%94-block-s/kniediipngcpmbmpeacaoinhoeipfina"
+    },
+    {
+      "name": "Seller Utilities - Productivity Tools for Amazon Sellers",
+      "description": "Productivity tools for Amazon Seller Central.",
+      "users": "N/A",
+      "rating": "5/5.0",
+      "link": "https://chromewebstore.google.com/detail/seller-utilities-producti/giemlimlagcjbnoinmedklabpcclbapb"
+    },
+    {
+      "name": "Zorga Productivity Tools",
+      "description": "Start your day right with a guided morning routine, task prioritizer, focus sessions and pomodoro timer.",
+      "users": "N/A",
+      "rating": "5/5.0",
+      "link": "https://chromewebstore.google.com/detail/zorga-productivity-tools/nbihkalndpfecnkjkcgphjglefefjgbk"
+    }
+  ],
+  "github_trending": [
+    {
+      "name": "ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "today_stars": "398 stars today"
+    },
+    {
+      "name": "helm/helm",
+      "description": "The Kubernetes Package Manager",
+      "today_stars": "23 stars today"
+    },
+    {
+      "name": "RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "today_stars": "1,709 stars today"
+    },
+    {
+      "name": "ruvnet/ruflo",
+      "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+      "today_stars": "129 stars today"
+    },
+    {
+      "name": "prettier/prettier",
+      "description": "Prettier is an opinionated code formatter.",
+      "today_stars": "19 stars today"
+    }
+  ],
+  "hacker_news": [
+    {
+      "title": "After the Lead Detonation in Iowa",
+      "author": "maxall4",
+      "score": 273,
+      "comments": 162,
+      "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa"
+    },
+    {
+      "title": "Nano Banana 3",
+      "author": "ollin",
+      "score": 812,
+      "comments": 398,
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    },
+    {
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "author": "tptacek",
+      "score": 177,
+      "comments": 58,
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html"
+    },
+    {
+      "title": "Vega",
+      "author": "lnivlac",
+      "score": 262,
+      "comments": 70,
+      "url": "https://www.nianticspatial.com/blog/vega"
+    },
+    {
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "author": "encyclopedism",
+      "score": 636,
+      "comments": 469,
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
+    }
+  ]
+}
