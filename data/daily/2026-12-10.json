@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-10",
+  "timestamp": "2026-12-10T23:23:45.896515-08:00",
+  "product_hunt": [
+    {
+      "name": "Bond",
+      "tagline": "The AI manager for your work",
+      "link": "https://www.producthunt.com/products/bond-12"
+    },
+    {
+      "name": "Ideogram 4.6 Dev",
+      "tagline": "Open-weights image editing model you can run on 24 GB",
+      "link": "https://www.producthunt.com/products/ideogram"
+    },
+    {
+      "name": "Dicta",
+      "tagline": "Local dictation with voice triggers for custom actions",
+      "link": "https://www.producthunt.com/products/dicta-2"
+    },
+    {
+      "name": "baton",
+      "tagline": "Keep coding when one Claude subscription runs out",
+      "link": "https://www.producthunt.com/products/baton-10"
+    },
+    {
+      "name": "Global Weather Data",
+      "tagline": "precise weather data anytime via API or download buttons",
+      "link": "https://www.producthunt.com/products/global-weather-data"
+    }
+  ],
+  "toolify": [],
+  "ai_tools": [],
+  "chrome_extensions": [
+    {
+      "name": "Agentic Workflow",
+      "description": "Build no-code AI workflows that extract page data, automate web actions, and connect your tools.",
+      "users": "N/A",
+      "rating": "0/5.0",
+      "link": "https://chromewebstore.google.com/detail/agentic-workflow/linlkeaipfpnhddjkpcbmldionajfifa"
+    },
+    {
+      "name": "Grok Automation Tools - Grok Auto Workflow",
+      "description": "Free local batch prompt automation, media workflows, and downloads for Grok.com.",
+      "users": "N/A",
+      "rating": "4.4/5.0",
+      "link": "https://chromewebstore.google.com/detail/grok-automation-tools-gro/dnapbpgalicpcmafibnpfhbpleikagnh"
+    },
+    {
+      "name": "GHL Workflows JSON Exporter",
+      "description": "Export and import GHL workflow templates with a polished JSON editor. License support: https://ghlworkflowspro.fiftydevs.com",
+      "users": "N/A",
+      "rating": "4.5/5.0",
+      "link": "https://chromewebstore.google.com/detail/ghl-workflows-json-export/epnhegdiefihpjkgjkfmnkkobkhmfepk"
+    },
+    {
+      "name": "Workflow Tracer",
+      "description": "Trace browser workflows locally and export clear instructions for people and AI.",
+      "users": "N/A",
+      "rating": "5/5.0",
+      "link": "https://chromewebstore.google.com/detail/workflow-tracer/acbllhmmoahpfiigibmefmeffamljjhc"
+    },
+    {
+      "name": "n8n Workflow Generator",
+      "description": "AI-powered n8n workflow builder, describe what you need, get a ready-to-use workflow on your canvas.",
+      "users": "N/A",
+      "rating": "5/5.0",
+      "link": "https://chromewebstore.google.com/detail/n8n-workflow-generator/obccapdjcgifbkomebcmmgbjckikanph"
+    }
+  ],
+  "github_trending": [
+    {
+      "name": "langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "today_stars": "832 stars today"
+    },
+    {
+      "name": "magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "today_stars": "1,741 stars today"
+    },
+    {
+      "name": "mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "today_stars": "438 stars today"
+    },
+    {
+      "name": "forcedotcom/sf-skills",
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "today_stars": "6 stars today"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "today_stars": "384 stars today"
+    }
+  ],
+  "hacker_news": [
+    {
+      "title": "Is your son an open source AI hacker?",
+      "author": "lxe",
+      "score": 217,
+      "comments": 39,
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html"
+    },
+    {
+      "title": "GitLab pushes a prompt injection to every instance",
+      "author": "gwehrli",
+      "score": 570,
+      "comments": 305,
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
+    },
+    {
+      "title": "Pretraining data can play a large role in misalignment",
+      "author": "mlmonkey",
+      "score": 136,
+      "comments": 105,
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/"
+    },
+    {
+      "title": "Evangelion UI",
+      "author": "frownyface",
+      "score": 588,
+      "comments": 112,
+      "url": "https://www.ff.bio/ui/evangelion"
+    },
+    {
+      "title": "Bring back netbooks please",
+      "author": "speckx",
+      "score": 341,
+      "comments": 351,
+      "url": "https://jetgirl.art/bring-back-netbooks-please/"
+    }
+  ]
+}
