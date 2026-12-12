@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-11",
+  "timestamp": "2026-12-11T23:19:56.875483-08:00",
+  "product_hunt": [
+    {
+      "name": "Altertable.ai",
+      "tagline": "The agentic platform that puts your company data to work",
+      "link": "https://www.producthunt.com/products/altertable"
+    },
+    {
+      "name": "Claude Duet",
+      "tagline": "Proactive AI agent for work",
+      "link": "https://www.producthunt.com/products/claude"
+    },
+    {
+      "name": "Brandfetch for ChatGPT",
+      "tagline": "Real logos, colors, and fonts of 50M+ brands, in ChatGPT",
+      "link": "https://www.producthunt.com/products/brandfetch"
+    },
+    {
+      "name": "Claude Explore",
+      "tagline": "Find, remix, and share what people make with Claude",
+      "link": "https://www.producthunt.com/products/claude-explore"
+    },
+    {
+      "name": "Clarify Signals",
+      "tagline": "Buying signals, right in your CRM.",
+      "link": "https://www.producthunt.com/products/clarify-6"
+    }
+  ],
+  "toolify": [],
+  "ai_tools": [],
+  "chrome_extensions": [
+    {
+      "name": "Timeline: AI Chat Productivity: GPT-6, Claude, Gemini",
+      "description": "Saved chat folders, timeline navigation, LaTeX copying, prompt library, chat export and screenshots, text highlighting, Flash Notes.",
+      "users": "N/A",
+      "rating": "4.7/5.0",
+      "link": "https://chromewebstore.google.com/detail/timeline-ai-chat-producti/fgebdnlceacaiaeikopldglhffljjlhh"
+    },
+    {
+      "name": "AI Chat Navigator",
+      "description": "Jump through AI chats, save prompts, and refine drafts locally in your browser.",
+      "users": "N/A",
+      "rating": "3.5/5.0",
+      "link": "https://chromewebstore.google.com/detail/ai-chat-navigator/jnoonpeekddinkiecaonhocaflcgbhap"
+    },
+    {
+      "name": "Chat with all AI models (Gemini, Claude, DeepSeek…) & AI Agents | AITOPIA",
+      "description": "AI Agent Marketplace & AI Sidebar with all AI models (Gemini, Claude, DeepSeek & more) and hundreds of AI Agents",
+      "users": "N/A",
+      "rating": "4.8/5.0",
+      "link": "https://chromewebstore.google.com/detail/chat-with-all-ai-models-g/becfinhbfclcgokjlobojlnldbfillpf"
+    },
+    {
+      "name": "AI Chat Sync",
+      "description": "Quickly open AI websites and chat with multiple AIs concurrently",
+      "users": "N/A",
+      "rating": "5/5.0",
+      "link": "https://chromewebstore.google.com/detail/ai-chat-sync/afjalhepkaledpiempnidkhijjaolffi"
+    },
+    {
+      "name": "AI Chat",
+      "description": "Use AI ChatBot for instant access to Anthropic Claude, ChatGpt and Gemini models.",
+      "users": "N/A",
+      "rating": "5/5.0",
+      "link": "https://chromewebstore.google.com/detail/ai-chat/pffdhhfimgbjinhhniodkcfnjncibagl"
+    }
+  ],
+  "github_trending": [
+    {
+      "name": "mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "today_stars": "468 stars today"
+    },
+    {
+      "name": "cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "today_stars": "462 stars today"
+    },
+    {
+      "name": "langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "today_stars": "1,556 stars today"
+    },
+    {
+      "name": "koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "today_stars": "675 stars today"
+    },
+    {
+      "name": "KKKKhazix/khazix-skills",
+      "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+      "today_stars": "178 stars today"
+    }
+  ],
+  "hacker_news": [
+    {
+      "title": "GPT-6.3 Astra",
+      "author": "sfkgtbor",
+      "score": 1342,
+      "comments": 745,
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    },
+    {
+      "title": "Notes on the TRACE Act",
+      "author": "neil_macintyre",
+      "score": 40,
+      "comments": 13,
+      "url": "https://neilmacintyre.com/posts/trace-act/"
+    },
+    {
+      "title": "Cosmopolitan v5.0",
+      "author": "rowbin",
+      "score": 244,
+      "comments": 53,
+      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0"
+    },
+    {
+      "title": "Portable Markdown – A PDF Alternative",
+      "author": "tilt",
+      "score": 345,
+      "comments": 150,
+      "url": "https://portablemarkdown.com"
+    },
+    {
+      "title": "Show HN: I built a retro game console for my kids",
+      "author": "simedw",
+      "score": 206,
+      "comments": 49,
+      "url": "https://simedw.com/2026/12/10/skiva-retro-console/"
+    }
+  ]
+}
