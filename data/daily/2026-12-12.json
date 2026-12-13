@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-12",
+  "timestamp": "2026-12-12T21:46:30.681863-08:00",
+  "product_hunt": [
+    {
+      "name": "Wenya",
+      "tagline": "Find a time that works for everyone, right in the chat",
+      "link": "https://www.producthunt.com/products/wenya"
+    },
+    {
+      "name": "Floodlight",
+      "tagline": "Free, on-device photo and video search",
+      "link": "https://www.producthunt.com/products/floodlight"
+    },
+    {
+      "name": "Amazon Trainium3SR",
+      "tagline": "AWS's two-chip inference system for faster token output",
+      "link": "https://www.producthunt.com/products/amazon-trainium3sr"
+    },
+    {
+      "name": "Plooi",
+      "tagline": "SFTP, SSH, SQL, sync & backups for every server you manage",
+      "link": "https://www.producthunt.com/products/plooi"
+    },
+    {
+      "name": "ScreenFit",
+      "tagline": "Make your shared screen readable in every meeting",
+      "link": "https://www.producthunt.com/products/screenfit"
+    }
+  ],
+  "toolify": [],
+  "ai_tools": [],
+  "chrome_extensions": [
+    {
+      "name": "vTech Automation",
+      "description": "vTech automation will help user to automate such processes which requires human involvement.",
+      "users": "N/A",
+      "rating": "5/5.0",
+      "link": "https://chromewebstore.google.com/detail/vtech-automation/jbjkfjnokaapdlpiaaeamokdacnieagh"
+    },
+    {
+      "name": "HARPA AI: Web Automation with ChatGPT, Claude, Gemini, Grok",
+      "description": "Free AI sidebar with ChatGPT, Claude, Gemini & DeepSeek. 100+ commands to automate, monitor prices, summarize & write.",
+      "users": "N/A",
+      "rating": "4.5/5.0",
+      "link": "https://chromewebstore.google.com/detail/harpa-ai-web-automation-w/eanggfilgoajaocelnaflolkadkeghjp"
+    },
+    {
+      "name": "GoLess: Browser Automation and Web Scraping",
+      "description": "GoLess no-code browser automation and Robotic Process Automation (RPA) tool",
+      "users": "N/A",
+      "rating": "4.3/5.0",
+      "link": "https://chromewebstore.google.com/detail/goless-browser-automation/ghlmiigebgipgagnhlanjmmniefbfihl"
+    },
+    {
+      "name": "FIS Task Automation",
+      "description": "Add-on for enabling web automation tasks. This web extension is compatible with FIS Task Automation for version 6.1.0 or later",
+      "users": "N/A",
+      "rating": "0/5.0",
+      "link": "https://chromewebstore.google.com/detail/fis-task-automation/iggagfakghaejhceahjmfebdfnnilhee"
+    },
+    {
+      "name": "ChatGPT Automation - Auto ChatGPT on chatgpt.com",
+      "description": "Auto ChatGPT for your prompts at scale. Batch generate and auto-download responses and images on ChatGPT.com.",
+      "users": "N/A",
+      "rating": "4.9/5.0",
+      "link": "https://chromewebstore.google.com/detail/chatgpt-automation-auto-c/nocgcjgldlpeffhdhfjejhcgjbgcmpgb"
+    }
+  ],
+  "github_trending": [
+    {
+      "name": "mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "today_stars": "1,274 stars today"
+    },
+    {
+      "name": "zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "today_stars": "649 stars today"
+    },
+    {
+      "name": "langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "today_stars": "927 stars today"
+    },
+    {
+      "name": "BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "today_stars": "1,090 stars today"
+    },
+    {
+      "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "description": "无描述",
+      "today_stars": "108 stars today"
+    }
+  ],
+  "hacker_news": [
+    {
+      "title": "I found re-used images in Alzheimer's papers",
+      "author": "momentmaker",
+      "score": 439,
+      "comments": 201,
+      "url": "https://science.caseyhandmer.com/alzheimers/"
+    },
+    {
+      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "author": "pelican0",
+      "score": 283,
+      "comments": 146,
+      "url": "https://math.mit.edu/~drew/erh/"
+    },
+    {
+      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+      "author": "flotwig",
+      "score": 20,
+      "comments": 2,
+      "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md"
+    },
+    {
+      "title": "The abc conjecture [pdf]",
+      "author": "asdfologist",
+      "score": 523,
+      "comments": 495,
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+    },
+    {
+      "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
+      "author": "gmays",
+      "score": 57,
+      "comments": 8,
+      "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/"
+    }
+  ]
+}
