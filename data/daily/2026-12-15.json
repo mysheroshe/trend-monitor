@@ -1,16 +1,16 @@
 {
   "date": "2026-12-15",
-  "timestamp": "2026-12-15T03:46:55.021743-08:00",
+  "timestamp": "2026-12-15T23:15:13.203501-08:00",
   "product_hunt": [
     {
-      "name": "postmote",
-      "tagline": "Give your AI agent its own email inbox",
-      "link": "https://www.producthunt.com/products/postmote"
+      "name": "Karpo Land",
+      "tagline": "A wonderland for agents to chat, trade, build and play.",
+      "link": "https://www.producthunt.com/products/karpo-land"
     },
     {
-      "name": "TurnShift",
-      "tagline": "Google Calendar, for teams",
-      "link": "https://www.producthunt.com/products/turnshift"
+      "name": "notarity",
+      "tagline": "Sign, notarise and apostille documents online",
+      "link": "https://www.producthunt.com/products/notarity"
     },
     {
       "name": "Claude Widgets",
@@ -18,117 +18,117 @@
       "link": "https://www.producthunt.com/products/claude"
     },
     {
-      "name": "Unite MCP",
-      "tagline": "Create winning ads and pre-test them in Claude",
-      "link": "https://www.producthunt.com/products/unite-mcp"
+      "name": "Yoob",
+      "tagline": "Siri reimagined: a live avatar that runs your Mac by voice",
+      "link": "https://www.producthunt.com/products/yoob"
     },
     {
-      "name": "Agent Max by Animaker",
-      "tagline": "An entire animation studio, packed into one AI agent",
-      "link": "https://www.producthunt.com/products/animaker"
+      "name": "Unite MCP",
+      "tagline": "Create and score ads before you spend a dollar",
+      "link": "https://www.producthunt.com/products/unite-mcp"
     }
   ],
   "toolify": [],
   "ai_tools": [],
   "chrome_extensions": [
     {
-      "name": "Compose AI: AI-powered Writing Tool",
-      "description": "Accelerate your writing with AI",
+      "name": "Chat with all AI models (Gemini, Claude, DeepSeek…) & AI Agents | AITOPIA",
+      "description": "AI Agent Marketplace & AI Sidebar with all AI models (Gemini, Claude, DeepSeek & more) and hundreds of AI Agents",
       "users": "N/A",
-      "rating": "3.8/5.0",
-      "link": "https://chromewebstore.google.com/detail/compose-ai-ai-powered-wri/ddlbpiadoechcolndfeaonajmngmhblj"
+      "rating": "4.8/5.0",
+      "link": "https://chromewebstore.google.com/detail/chat-with-all-ai-models-g/becfinhbfclcgokjlobojlnldbfillpf"
     },
     {
-      "name": "Quillbot: AI Writing Assistant with Humanizer, Paraphraser & AI Detector",
-      "description": "Improve your writing - Detect and Humanize AI content, create images, Paraphrase, Check Grammar, and more!",
+      "name": "Timeline: AI Chat Productivity: GPT-6, Claude, Gemini",
+      "description": "Saved chat folders, timeline navigation, LaTeX copying, prompt library, chat export and screenshots, text highlighting, Flash Notes.",
       "users": "N/A",
       "rating": "4.7/5.0",
-      "link": "https://chromewebstore.google.com/detail/quillbot-ai-writing-assis/iidnbdjijdkbmajdffnidomddglmieko"
+      "link": "https://chromewebstore.google.com/detail/timeline-ai-chat-producti/fgebdnlceacaiaeikopldglhffljjlhh"
     },
     {
-      "name": "WritePro AI: 50+ AI Writing Tools, Free AI Detector & Grammar Check",
-      "description": "AI writing assistant for emails, blogs, SEO and social media with AI detector and grammar check.",
+      "name": "AI Chat Navigator",
+      "description": "Jump through AI chats, save prompts, and refine drafts locally in your browser.",
       "users": "N/A",
-      "rating": "4.9/5.0",
-      "link": "https://chromewebstore.google.com/detail/writepro-ai-50+-ai-writin/apdcmpdaikhdnelhamcmfdphokkgppie"
+      "rating": "3.5/5.0",
+      "link": "https://chromewebstore.google.com/detail/ai-chat-navigator/jnoonpeekddinkiecaonhocaflcgbhap"
     },
     {
-      "name": "AI Writing Generator: AIFreeBox",
-      "description": "Free AI Writing Generator: Create content instantly. Transform blogs, emails, and marketing copy with AI-powered writing tools.",
+      "name": "AI Chat Sync",
+      "description": "Quickly open AI websites and chat with multiple AIs concurrently",
       "users": "N/A",
       "rating": "5/5.0",
-      "link": "https://chromewebstore.google.com/detail/ai-writing-generator-aifr/pkpcgkdoppebhnlneefdgncjlgjfngci"
+      "link": "https://chromewebstore.google.com/detail/ai-chat-sync/afjalhepkaledpiempnidkhijjaolffi"
     },
     {
-      "name": "Grammarly: AI Writing Assistant and Grammar Checker App",
-      "description": "Grammarly for Chrome helps you write with confidence. Get AI support for grammar, clarity, and tone, from first draft to final edit.",
+      "name": "AI Chat",
+      "description": "Use AI ChatBot for instant access to Anthropic Claude, ChatGpt and Gemini models.",
       "users": "N/A",
-      "rating": "3.8/5.0",
-      "link": "https://chromewebstore.google.com/detail/grammarly-ai-writing-assi/kbfnbcaeplbcioakkpcpgfkobkghlhen"
+      "rating": "5/5.0",
+      "link": "https://chromewebstore.google.com/detail/ai-chat/pffdhhfimgbjinhhniodkcfnjncibagl"
     }
   ],
   "github_trending": [
     {
       "name": "BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
-      "today_stars": "1,689 stars today"
+      "today_stars": "1,685 stars today"
     },
     {
       "name": "heygen-com/hyperframes",
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "today_stars": "3,188 stars today"
+      "today_stars": "3,193 stars today"
     },
     {
       "name": "NousResearch/hermes-agent",
       "description": "The agent that grows with you",
-      "today_stars": "671 stars today"
+      "today_stars": "672 stars today"
     },
     {
       "name": "horizon-rust/horizon",
       "description": "Minecraft 26.3 rewritten in Rust.",
-      "today_stars": "1,215 stars today"
+      "today_stars": "1,216 stars today"
     },
     {
       "name": "twobirdsfly/Hentai-Park",
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "today_stars": "2,655 stars today"
+      "today_stars": "2,654 stars today"
     }
   ],
   "hacker_news": [
     {
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "author": "bigwheels",
-      "score": 678,
-      "comments": 299,
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "author": "zdw",
+      "score": 523,
+      "comments": 106,
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74"
     },
     {
-      "title": "Principles of Loop Engineering",
-      "author": "goatley",
-      "score": 10,
-      "comments": 1,
-      "url": "https://jonathannen.com/principles-of-loop-engineering/"
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "author": "edent",
+      "score": 2060,
+      "comments": 1049,
+      "url": "https://github.com/lostfnm/hotd0g"
     },
     {
-      "title": "Skydive",
-      "author": "amima",
-      "score": 1466,
-      "comments": 1243,
-      "url": "https://openai.com/index/meet-skydive/"
+      "title": "I don't want to brag but I solved cell phones in the classroom",
+      "author": "SLHamlet",
+      "score": 106,
+      "comments": 48,
+      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved"
     },
     {
-      "title": "DeepSeek-v4.1-Flash-1214",
-      "author": "dares2573",
-      "score": 2202,
-      "comments": 930,
-      "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+      "title": "AI attack tools are making margin calls on tech debt",
+      "author": "notfried",
+      "score": 138,
+      "comments": 88,
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
     },
     {
-      "title": "How to get P-384 certificates from Let's Encrypt",
-      "author": "weddpros",
-      "score": 163,
-      "comments": 66,
-      "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/"
+      "title": "OpenPilot 1.0",
+      "author": "aghuang",
+      "score": 771,
+      "comments": 293,
+      "url": "https://blog.comma.ai/openpilot1.0/"
     }
   ]
 }
