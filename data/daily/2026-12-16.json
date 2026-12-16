@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-16",
+  "timestamp": "2026-12-16T14:27:54.117949-08:00",
+  "product_hunt": [
+    {
+      "name": "Validere",
+      "tagline": "Environmental Operations Software",
+      "link": "https://www.producthunt.com/products/validere"
+    },
+    {
+      "name": "Loosn",
+      "tagline": "13-minute AI physical therapy, backed by licensed PTs",
+      "link": "https://www.producthunt.com/products/loosn"
+    },
+    {
+      "name": "Motionmallow",
+      "tagline": "The video editor for people who hate editing",
+      "link": "https://www.producthunt.com/products/motionmallow"
+    },
+    {
+      "name": "viewtower.ai",
+      "tagline": "Manage and Sync AI Agent Skills across your team and agents.",
+      "link": "https://www.producthunt.com/products/viewtower-ai"
+    },
+    {
+      "name": "Opendive",
+      "tagline": "Open-source Skydive alternative for Windows and macOS",
+      "link": "https://www.producthunt.com/products/opendive-2"
+    }
+  ],
+  "toolify": [],
+  "ai_tools": [],
+  "chrome_extensions": [
+    {
+      "name": "HARPA AI: Web Automation with ChatGPT, Claude, Gemini, Grok",
+      "description": "Free AI sidebar with ChatGPT, Claude, Gemini & DeepSeek. 100+ commands to automate, monitor prices, summarize & write.",
+      "users": "N/A",
+      "rating": "4.5/5.0",
+      "link": "https://chromewebstore.google.com/detail/harpa-ai-web-automation-w/eanggfilgoajaocelnaflolkadkeghjp"
+    },
+    {
+      "name": "vTech Automation",
+      "description": "vTech automation will help user to automate such processes which requires human involvement.",
+      "users": "N/A",
+      "rating": "5/5.0",
+      "link": "https://chromewebstore.google.com/detail/vtech-automation/jbjkfjnokaapdlpiaaeamokdacnieagh"
+    },
+    {
+      "name": "FIS Task Automation",
+      "description": "Add-on for enabling web automation tasks. This web extension is compatible with FIS Task Automation for version 6.1.0 or later",
+      "users": "N/A",
+      "rating": "0/5.0",
+      "link": "https://chromewebstore.google.com/detail/fis-task-automation/iggagfakghaejhceahjmfebdfnnilhee"
+    },
+    {
+      "name": "Veo Automation: VEO & Nano Banana Google Flow",
+      "description": "Veo Automation for Google Flow — free bulk VEO 3 & Nano Banana generation, auto-download 4K, batch prompt queue at scale.",
+      "users": "N/A",
+      "rating": "4.7/5.0",
+      "link": "https://chromewebstore.google.com/detail/veo-automation-veo-nano-b/lnadnaegfljibehcgclljdefggflfpkn"
+    },
+    {
+      "name": "ChatGPT Prompt Automation Queue",
+      "description": "Automate ChatGPT prompts with prompt chains and queues for efficient, time-saving interactions.",
+      "users": "N/A",
+      "rating": "3.7/5.0",
+      "link": "https://chromewebstore.google.com/detail/chatgpt-prompt-automation/cbklehpbfkfcddaodpbaeohjkliliecg"
+    }
+  ],
+  "github_trending": [
+    {
+      "name": "openai/plugins",
+      "description": "OpenAI Plugins",
+      "today_stars": "621 stars today"
+    },
+    {
+      "name": "danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "today_stars": "830 stars today"
+    },
+    {
+      "name": "heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "today_stars": "2,126 stars today"
+    },
+    {
+      "name": "shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "today_stars": "899 stars today"
+    },
+    {
+      "name": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "today_stars": "1,313 stars today"
+    }
+  ],
+  "hacker_news": [
+    {
+      "title": "The end of Anna's Archive",
+      "author": "jarboot",
+      "score": 1636,
+      "comments": 369,
+      "url": "https://annas-archive.gl/"
+    },
+    {
+      "title": "Own Your Phone Initiative",
+      "author": "todsacerdoti",
+      "score": 359,
+      "comments": 113,
+      "url": "https://www.ownyourphone.org/"
+    },
+    {
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "author": "acossta",
+      "score": 148,
+      "comments": 52,
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+    },
+    {
+      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "author": "MrFinch",
+      "score": 215,
+      "comments": 65,
+      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/"
+    },
+    {
+      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "author": "wondersky",
+      "score": 173,
+      "comments": 51,
+      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+    }
+  ]
+}
