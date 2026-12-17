@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-17",
+  "timestamp": "2026-12-17T11:29:01.988826-08:00",
+  "product_hunt": [
+    {
+      "name": "Google Maps Driving Simulator",
+      "tagline": "Drive cars and trains anywhere on Earth in your browser",
+      "link": "https://www.producthunt.com/products/google-maps-driving-simulator"
+    },
+    {
+      "name": "Maptera",
+      "tagline": "A map of places chosen by people you trust",
+      "link": "https://www.producthunt.com/products/maptera"
+    },
+    {
+      "name": "InferCloud",
+      "tagline": "Provisioning and connecting local AI inference",
+      "link": "https://www.producthunt.com/products/infercloud"
+    },
+    {
+      "name": "Madiroom Studio",
+      "tagline": "AI multitrack MIDI studio for DAWs, Synth V & Suno Cover",
+      "link": "https://www.producthunt.com/products/madiroom-studio"
+    },
+    {
+      "name": "Asa: Calendar",
+      "tagline": "A calm calendar for iCloud, Google and Outlook",
+      "link": "https://www.producthunt.com/products/asa-calendar"
+    }
+  ],
+  "toolify": [],
+  "ai_tools": [],
+  "chrome_extensions": [
+    {
+      "name": "QuestionAI Homework Powered AI Assistant",
+      "description": "AI Copilot can answer screenshot queries and assist with writing, summarizing, translating, and grammar checking.",
+      "users": "N/A",
+      "rating": "4.7/5.0",
+      "link": "https://chromewebstore.google.com/detail/questionai-homework-power/hajphibbdloomfdkeoejchiikjggnaif"
+    },
+    {
+      "name": "AI Assistant",
+      "description": "AI Assistant helps you answer question, summarize and explain pages and texts!",
+      "users": "N/A",
+      "rating": "3/5.0",
+      "link": "https://chromewebstore.google.com/detail/ai-assistant/manahiemhgolofngagbjjefiibejhcgm"
+    },
+    {
+      "name": "AI Voice Assistant – Smart Browser Copilot",
+      "description": "AI assistant that works inside your browser tab. Ask by voice and get instant, context-aware AI responses.",
+      "users": "N/A",
+      "rating": "3.9/5.0",
+      "link": "https://chromewebstore.google.com/detail/ai-voice-assistant-%E2%80%93-smar/daamboajoclakkelbnglldlckknjfdjb"
+    },
+    {
+      "name": "Voila – AI Assistant, Copilot and AI Writer",
+      "description": "Seamless personal AI assistant powered by GPT-5 to help you create, write, summarize, brainstorm, and research on any website.",
+      "users": "N/A",
+      "rating": "4.6/5.0",
+      "link": "https://chromewebstore.google.com/detail/voila-%E2%80%93-ai-assistant-copi/cakobppopkpmmglabcdcklncbckjpkcl"
+    },
+    {
+      "name": "GEE AI Assistant",
+      "description": "Generate, modify, and fix Google Earth Engine code using AI Models. Now with new Voice Mode & 5200+ Datasets!",
+      "users": "N/A",
+      "rating": "5/5.0",
+      "link": "https://chromewebstore.google.com/detail/gee-ai-assistant/kldhacnbicjpbdiebjjflnhgcmheokkl"
+    }
+  ],
+  "github_trending": [
+    {
+      "name": "openai/plugins",
+      "description": "OpenAI Plugins",
+      "today_stars": "1,238 stars today"
+    },
+    {
+      "name": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "today_stars": "1,341 stars today"
+    },
+    {
+      "name": "shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "today_stars": "1,270 stars today"
+    },
+    {
+      "name": "google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "today_stars": "242 stars today"
+    },
+    {
+      "name": "danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "today_stars": "669 stars today"
+    }
+  ],
+  "hacker_news": [
+    {
+      "title": "Mistral 5 Nano and Flash",
+      "author": "terramex",
+      "score": 178,
+      "comments": 116,
+      "url": "https://mistral.ai/news/mistral-5/"
+    },
+    {
+      "title": "Bill C-22's passage is a generational mistake",
+      "author": "laurex",
+      "score": 883,
+      "comments": 238,
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake"
+    },
+    {
+      "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+      "author": "wondersky",
+      "score": 594,
+      "comments": 304,
+      "url": "https://opencode.ai/changelog/v2.6.0"
+    },
+    {
+      "title": "Claude Conjectures",
+      "author": "acossta",
+      "score": 231,
+      "comments": 111,
+      "url": "https://www.anthropic.com/conjectures"
+    },
+    {
+      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+      "author": "natezwe",
+      "score": 466,
+      "comments": 169,
+      "url": "https://news.ycombinator.com/item?id=50936177"
+    }
+  ]
+}
