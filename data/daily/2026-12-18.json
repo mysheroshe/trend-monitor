@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-18",
+  "timestamp": "2026-12-18T11:23:23.126657-08:00",
+  "product_hunt": [
+    {
+      "name": "Sprocket",
+      "tagline": "AI agent for building hardware products",
+      "link": "https://www.producthunt.com/products/sprocket-2"
+    },
+    {
+      "name": "Agentcall",
+      "tagline": "Your AI agents join meetings and speak 90+ languages",
+      "link": "https://www.producthunt.com/products/agentcall-3"
+    },
+    {
+      "name": "Space World ’96",
+      "tagline": "Immersive re-creation of the Nintendo Space World 1996 expo",
+      "link": "https://www.producthunt.com/products/space-world-96"
+    },
+    {
+      "name": "Neural Canvas",
+      "tagline": "AI draws as it talks. You change what happens next.",
+      "link": "https://www.producthunt.com/products/neural-canvas-3"
+    },
+    {
+      "name": "Copostr",
+      "tagline": "Get a ton of content scheduled, from one AI interview",
+      "link": "https://www.producthunt.com/products/copostr"
+    }
+  ],
+  "toolify": [],
+  "ai_tools": [],
+  "chrome_extensions": [
+    {
+      "name": "Compose AI: AI-powered Writing Tool",
+      "description": "Accelerate your writing with AI",
+      "users": "N/A",
+      "rating": "3.8/5.0",
+      "link": "https://chromewebstore.google.com/detail/compose-ai-ai-powered-wri/ddlbpiadoechcolndfeaonajmngmhblj"
+    },
+    {
+      "name": "WritePro AI: 50+ AI Writing Tools, Free AI Detector & Grammar Check",
+      "description": "AI writing assistant for emails, blogs, SEO and social media with AI detector and grammar check.",
+      "users": "N/A",
+      "rating": "4.9/5.0",
+      "link": "https://chromewebstore.google.com/detail/writepro-ai-50+-ai-writin/apdcmpdaikhdnelhamcmfdphokkgppie"
+    },
+    {
+      "name": "Quillbot: AI Writing Assistant with Humanizer, Paraphraser & AI Detector",
+      "description": "Improve your writing - Detect and Humanize AI content, create images, Paraphrase, Check Grammar, and more!",
+      "users": "N/A",
+      "rating": "4.7/5.0",
+      "link": "https://chromewebstore.google.com/detail/quillbot-ai-writing-assis/iidnbdjijdkbmajdffnidomddglmieko"
+    },
+    {
+      "name": "Grammarly: AI Writing Assistant and Grammar Checker App",
+      "description": "Grammarly for Chrome helps you write with confidence. Get AI support for grammar, clarity, and tone, from first draft to final edit.",
+      "users": "N/A",
+      "rating": "3.8/5.0",
+      "link": "https://chromewebstore.google.com/detail/grammarly-ai-writing-assi/kbfnbcaeplbcioakkpcpgfkobkghlhen"
+    },
+    {
+      "name": "AI Writing Generator: AIFreeBox",
+      "description": "Free AI Writing Generator: Create content instantly. Transform blogs, emails, and marketing copy with AI-powered writing tools.",
+      "users": "N/A",
+      "rating": "5/5.0",
+      "link": "https://chromewebstore.google.com/detail/ai-writing-generator-aifr/pkpcgkdoppebhnlneefdgncjlgjfngci"
+    }
+  ],
+  "github_trending": [
+    {
+      "name": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "today_stars": "1,242 stars today"
+    },
+    {
+      "name": "Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "today_stars": "768 stars today"
+    },
+    {
+      "name": "openai/plugins",
+      "description": "OpenAI Plugins",
+      "today_stars": "1,117 stars today"
+    },
+    {
+      "name": "php/php-src",
+      "description": "The PHP Interpreter",
+      "today_stars": "41 stars today"
+    },
+    {
+      "name": "google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "today_stars": "711 stars today"
+    }
+  ],
+  "hacker_news": [
+    {
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "author": "rendx",
+      "score": 281,
+      "comments": 115,
+      "url": "https://project-elyx.github.io/ATor/"
+    },
+    {
+      "title": "M 7.1 – East of Hokkaido, Japan",
+      "author": "mikhael",
+      "score": 48,
+      "comments": 4,
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive"
+    },
+    {
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "author": "ilkkao",
+      "score": 267,
+      "comments": 107,
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+    },
+    {
+      "title": "Contabo got pwned. How bad is it? They'd like to know too",
+      "author": "chalmovsky",
+      "score": 245,
+      "comments": 53,
+      "url": "https://chalmovsky.com/posts/contabo"
+    },
+    {
+      "title": "Gemini Helium",
+      "author": "_hmj",
+      "score": 356,
+      "comments": 316,
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    }
+  ]
+}
