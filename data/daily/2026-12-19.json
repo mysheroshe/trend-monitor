@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-19",
+  "timestamp": "2026-12-19T10:58:43.337533-08:00",
+  "product_hunt": [
+    {
+      "name": "ElevenLabs Voice Changer v2",
+      "tagline": "Swap your voice but keep your emotion and timing",
+      "link": "https://www.producthunt.com/products/elevenlabs"
+    },
+    {
+      "name": "NeedleVox",
+      "tagline": "4 MB offline Mac voice input for Vibe Coding",
+      "link": "https://www.producthunt.com/products/needlevox"
+    },
+    {
+      "name": "polystatus.dev",
+      "tagline": "A free status page for your site in seconds",
+      "link": "https://www.producthunt.com/products/polylane"
+    },
+    {
+      "name": "Botato",
+      "tagline": "Bring your AI agent (Instinct, Hermes etc) to the meeting",
+      "link": "https://www.producthunt.com/products/botato-2"
+    },
+    {
+      "name": "Helix GTM",
+      "tagline": "Each GTM task as an AI tool",
+      "link": "https://www.producthunt.com/products/helix-gtm"
+    }
+  ],
+  "toolify": [
+    {
+      "name": "Claude 2",
+      "description": "Claude is an AI assistant from Anthropic that helps with tasks via natural language.",
+      "monthly_visit": "1.4B",
+      "growth_rate": "12.39%",
+      "link": "https://www.toolify.ai/tool/claude-2"
+    },
+    {
+      "name": "Muse.ai",
+      "description": "A personal AI agent that completes everyday tasks across your apps",
+      "monthly_visit": "70.6M",
+      "growth_rate": "54.32%",
+      "link": "https://www.toolify.ai/tool/muse-ai-1"
+    },
+    {
+      "name": "Lovescape AI",
+      "description": "Platform for creating and interacting with AI girlfriends through chat, visuals, and voice.",
+      "monthly_visit": "44.6M",
+      "growth_rate": "46.80%",
+      "link": "https://www.toolify.ai/tool/lovescape-ai"
+    },
+    {
+      "name": "Emochi",
+      "description": "Immersive Roleplay with AI characters for free on Emochi! More than 1 million characters and bots to chat with",
+      "monthly_visit": "46.0M",
+      "growth_rate": "29.63%",
+      "link": "https://www.toolify.ai/tool/emochi"
+    },
+    {
+      "name": "ElevenLabs",
+      "description": "AI audio platform offering text-to-speech, voice cloning, and dubbing services.",
+      "monthly_visit": "52.1M",
+      "growth_rate": "22.83%",
+      "link": "https://www.toolify.ai/tool/elevenlabs-io"
+    }
+  ],
+  "ai_tools": [],
+  "chrome_extensions": [
+    {
+      "name": "Sider: AI Sidebar with Chat & Browser Agent - ChatGPT, Claude, Gemini",
+      "description": "AI sidebar: ChatGPT, Claude, Gemini & Grok. Automate web tasks, customize sites you use & create AI images/videos.",
+      "users": "N/A",
+      "rating": "4.9/5.0",
+      "link": "https://chromewebstore.google.com/detail/sider-ai-sidebar-with-cha/difoiogjjojoaoomphldepapgpbgkhkb"
+    },
+    {
+      "name": "Monica: All-In-One AI Assist & Smartest  AI Agent",
+      "description": "One stop AI Assistant with GPT, Claude, Gemini: Chat, Write, Translate, Search, Summarize, image generator, video generation",
+      "users": "N/A",
+      "rating": "4.8/5.0",
+      "link": "https://chromewebstore.google.com/detail/monica-all-in-one-ai-assi/ofpnmcalabcbjgholdjcjblkibolbppb"
+    },
+    {
+      "name": "GPTZero: AI Detection & Writing Replay",
+      "description": "Bring AI detection, citation checks, live essay feedback, and writing replays directly into Google Docs and your workflow.",
+      "users": "N/A",
+      "rating": "4.6/5.0",
+      "link": "https://chromewebstore.google.com/detail/gptzero-ai-detection-writ/kgobeoibakoahbfnlficpmibdbkdchap"
+    },
+    {
+      "name": "HARPA AI: Web Automation with ChatGPT, Claude, Gemini, Grok",
+      "description": "Free AI sidebar with ChatGPT, Claude, Gemini & DeepSeek. 100+ commands to automate, monitor prices, summarize & write.",
+      "users": "N/A",
+      "rating": "4.5/5.0",
+      "link": "https://chromewebstore.google.com/detail/harpa-ai-web-automation-w/eanggfilgoajaocelnaflolkadkeghjp"
+    },
+    {
+      "name": "Kiwi Tab - New Tab Page with Widgets & AI",
+      "description": "A modern homescreen with widgets, AI search, Live Backgrounds and more",
+      "users": "N/A",
+      "rating": "5/5.0",
+      "link": "https://chromewebstore.google.com/detail/kiwi-tab-new-tab-page-wit/eejoooaokbndcbilebhdhaedjcebloom"
+    }
+  ],
+  "github_trending": [
+    {
+      "name": "google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "today_stars": "329 stars today"
+    },
+    {
+      "name": "Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "today_stars": "1,319 stars today"
+    },
+    {
+      "name": "sickn33/agentic-awesome-skills",
+      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "today_stars": "83 stars today"
+    },
+    {
+      "name": "HiveForensics-AI/knolo-core",
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "today_stars": "12 stars today"
+    },
+    {
+      "name": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "today_stars": "1,170 stars today"
+    }
+  ],
+  "hacker_news": [
+    {
+      "title": "Mitnc – MIT for everyone except Anthropic license",
+      "author": "grej",
+      "score": 766,
+      "comments": 232,
+      "url": "https://github.com/the-shop/mitnc"
+    },
+    {
+      "title": "Brilliant Computer Chip Diné Weaving",
+      "author": "todsacerdoti",
+      "score": 29,
+      "comments": 5,
+      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html"
+    },
+    {
+      "title": "UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975",
+      "author": "gnabgib",
+      "score": 236,
+      "comments": 127,
+      "url": "https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her"
+    },
+    {
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "author": "fauigerzigerk",
+      "score": 1086,
+      "comments": 430,
+      "url": "https://twitter.com/mark_k/status/2134189805395120497"
+    },
+    {
+      "title": "Capitalism and Inefficient Consumption",
+      "author": "momentmaker",
+      "score": 18,
+      "comments": 3,
+      "url": "https://drafts.interfluidity.com/2026/12/15/capitalism-and-inefficient-consumption/index.html"
+    }
+  ]
+}
