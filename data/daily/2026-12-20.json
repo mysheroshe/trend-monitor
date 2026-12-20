@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-20",
+  "timestamp": "2026-12-20T10:59:17.384930-08:00",
+  "product_hunt": [
+    {
+      "name": "Morgen MCP",
+      "tagline": "Plan your day by asking Claude or ChatGPT",
+      "link": "https://www.producthunt.com/products/morgen"
+    },
+    {
+      "name": "FolderKlick",
+      "tagline": "Click a Finder window and your save dialog jumps there",
+      "link": "https://www.producthunt.com/products/folderklick"
+    },
+    {
+      "name": "Fish Audio Realtime1-Mini",
+      "tagline": "Open-weight full-duplex voice agent with 77 ms latency",
+      "link": "https://www.producthunt.com/products/fish-speech"
+    },
+    {
+      "name": "Aureum",
+      "tagline": "Talk to satellites. Track what’s really happening on Earth.",
+      "link": "https://www.producthunt.com/products/aureum-3"
+    },
+    {
+      "name": "Tarry",
+      "tagline": "A personal assistant that runs the AI on your own PC",
+      "link": "https://www.producthunt.com/products/tarry"
+    }
+  ],
+  "toolify": [
+    {
+      "name": "Stackie.AI",
+      "description": "A life logger for journaling, tracking habits, managing information, and AI-assisted learning.",
+      "category": "Just launched",
+      "link": "https://www.toolify.ai/tool/stackie-ai-notes-tracker-memo-more"
+    },
+    {
+      "name": "Scout AI",
+      "description": "AI agent for automated creator discovery, outreach, and influencer campaign management",
+      "category": "Just launched",
+      "link": "https://www.toolify.ai/tool/scout-ai-1"
+    },
+    {
+      "name": "SkynetAccessibility Scanner",
+      "description": "An automated accessibility audit tool identifies WCAG & ADA compliance gaps, provides accessibility scores, and  provides AI accessibility remediation recommendations.",
+      "category": "Just launched",
+      "link": "https://www.toolify.ai/tool/skynetaccessibility-scanner"
+    },
+    {
+      "name": "Zentivue",
+      "description": "AI drafts client-specific content for human review and approval",
+      "category": "Just launched",
+      "link": "https://www.toolify.ai/tool/zentivue"
+    },
+    {
+      "name": "Orderly AI",
+      "description": "The omnichannel customer AI agent that knows every customer and completes their bookings, payments and sales.",
+      "category": "Just launched",
+      "link": "https://www.toolify.ai/tool/orderly-ai"
+    }
+  ],
+  "ai_tools": [],
+  "chrome_extensions": [
+    {
+      "name": "Chat with all AI models (Gemini, Claude, DeepSeek…) & AI Agents | AITOPIA",
+      "description": "AI Agent Marketplace & AI Sidebar with all AI models (Gemini, Claude, DeepSeek & more) and hundreds of AI Agents",
+      "users": "N/A",
+      "rating": "4.8/5.0",
+      "link": "https://chromewebstore.google.com/detail/chat-with-all-ai-models-g/becfinhbfclcgokjlobojlnldbfillpf"
+    },
+    {
+      "name": "Sider: AI Sidebar with Chat & Browser Agent - ChatGPT, Claude, Gemini",
+      "description": "AI sidebar: ChatGPT, Claude, Gemini & Grok. Automate web tasks, customize sites you use & create AI images/videos.",
+      "users": "N/A",
+      "rating": "4.9/5.0",
+      "link": "https://chromewebstore.google.com/detail/sider-ai-sidebar-with-cha/difoiogjjojoaoomphldepapgpbgkhkb"
+    },
+    {
+      "name": "AI Chat",
+      "description": "Use AI ChatBot for instant access to Anthropic Claude, ChatGpt and Gemini models.",
+      "users": "N/A",
+      "rating": "5/5.0",
+      "link": "https://chromewebstore.google.com/detail/ai-chat/pffdhhfimgbjinhhniodkcfnjncibagl"
+    },
+    {
+      "name": "AI Chat Sync",
+      "description": "Quickly open AI websites and chat with multiple AIs concurrently",
+      "users": "N/A",
+      "rating": "5/5.0",
+      "link": "https://chromewebstore.google.com/detail/ai-chat-sync/afjalhepkaledpiempnidkhijjaolffi"
+    },
+    {
+      "name": "AI Chat Navigator",
+      "description": "Jump through AI chats, save prompts, and refine drafts locally in your browser.",
+      "users": "N/A",
+      "rating": "3.5/5.0",
+      "link": "https://chromewebstore.google.com/detail/ai-chat-navigator/jnoonpeekddinkiecaonhocaflcgbhap"
+    }
+  ],
+  "github_trending": [
+    {
+      "name": "google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "today_stars": "1,241 stars today"
+    },
+    {
+      "name": "HiveForensics-AI/knolo-core",
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "today_stars": "326 stars today"
+    },
+    {
+      "name": "Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "today_stars": "1,368 stars today"
+    },
+    {
+      "name": "ag-ui-protocol/ag-ui",
+      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "today_stars": "91 stars today"
+    },
+    {
+      "name": "1jehuang/jcode",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "today_stars": "180 stars today"
+    }
+  ],
+  "hacker_news": [
+    {
+      "title": "3FS: High Performance Distributed Filesystem",
+      "author": "anigbrowl",
+      "score": 41,
+      "comments": 12,
+      "url": "https://github.com/deepseek-ai/3fs"
+    },
+    {
+      "title": "Mistral 5 Architecture Notes",
+      "author": "ModelForge",
+      "score": 60,
+      "comments": 0,
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
+    },
+    {
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "author": "johndamaia",
+      "score": 324,
+      "comments": 157,
+      "url": "https://news.ycombinator.com/item?id=50975131"
+    },
+    {
+      "title": "Ask HN: What are your predictions for 2027?",
+      "author": "csomar",
+      "score": 49,
+      "comments": 94,
+      "url": "https://news.ycombinator.com/item?id=50977627"
+    },
+    {
+      "title": "Block Anthropic traffic from your websites",
+      "author": "ashbreaker",
+      "score": 1144,
+      "comments": 468,
+      "url": "https://github.com/LEXUGE/robotic"
+    }
+  ]
+}
