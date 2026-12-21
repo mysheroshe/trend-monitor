@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-21",
+  "timestamp": "2026-12-21T14:18:30.805571-08:00",
+  "product_hunt": [
+    {
+      "name": "Boski",
+      "tagline": "Text a shopper that buys, tracks and handles your returns",
+      "link": "https://www.producthunt.com/products/boski"
+    },
+    {
+      "name": "A1152 Mouse Performance",
+      "tagline": "Bring your 20-year-old wired Apple Mouse up to speed",
+      "link": "https://www.producthunt.com/products/a1152-mouse-performance"
+    },
+    {
+      "name": "SEO MCP by Screpy",
+      "tagline": "Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex",
+      "link": "https://www.producthunt.com/products/screpy"
+    },
+    {
+      "name": "Tembo Bots",
+      "tagline": "Hire AI teammates that own whole jobs, like QA or on-call",
+      "link": "https://www.producthunt.com/products/tembo-bots"
+    },
+    {
+      "name": "Year of Travel",
+      "tagline": "Your year of travel, drawn on a globe",
+      "link": "https://www.producthunt.com/products/year-of-travel"
+    }
+  ],
+  "toolify": [],
+  "ai_tools": [],
+  "chrome_extensions": [
+    {
+      "name": "React Developer Tools",
+      "description": "Adds React debugging tools to the Chrome Developer Tools.\n\nCreated from revision e94ff830eb.",
+      "users": "N/A",
+      "rating": "3.6/5.0",
+      "link": "https://chromewebstore.google.com/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi"
+    },
+    {
+      "name": "Web Developer",
+      "description": "Adds a toolbar button with various web developer tools.",
+      "users": "N/A",
+      "rating": "4.3/5.0",
+      "link": "https://chromewebstore.google.com/detail/web-developer/bfbameneiokkgbdmiekhjnmfkcnldhhm"
+    },
+    {
+      "name": "Preact Developer Tools",
+      "description": "Adds debugging tools for Preact to Chrome",
+      "users": "N/A",
+      "rating": "4.5/5.0",
+      "link": "https://chromewebstore.google.com/detail/preact-developer-tools/ilcajpmogmhpliinlbcdebhbcanbghmd"
+    },
+    {
+      "name": "Make DevTool",
+      "description": "Inspect your scenarios in Make at a glance!",
+      "users": "N/A",
+      "rating": "3.8/5.0",
+      "link": "https://chromewebstore.google.com/detail/make-devtool/ainnemkhpnjgkhcdkfbhmlenkhehmfhi"
+    },
+    {
+      "name": "Next Experience Developer Tools",
+      "description": "Debugging/Profiling tools for your ServiceNow Next Experiences.",
+      "users": "N/A",
+      "rating": "4.4/5.0",
+      "link": "https://chromewebstore.google.com/detail/next-experience-developer/ilkodijinjhpdnnfpccijledlapkfmhc"
+    }
+  ],
+  "github_trending": [
+    {
+      "name": "Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "today_stars": "1,919 stars today"
+    },
+    {
+      "name": "google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "today_stars": "1,826 stars today"
+    },
+    {
+      "name": "openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "today_stars": "1,189 stars today"
+    },
+    {
+      "name": "debpalash/VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "today_stars": "1,738 stars today"
+    },
+    {
+      "name": "fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "today_stars": "791 stars today"
+    }
+  ],
+  "hacker_news": [
+    {
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "author": "_hmj",
+      "score": 715,
+      "comments": 687,
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+      "title": "Don't cancel your subscriptions, open-source your traces",
+      "author": "davidyli",
+      "score": 245,
+      "comments": 71,
+      "url": "https://www.jonat.li/writing/share-your-traces"
+    },
+    {
+      "title": "Starship Flight 16",
+      "author": "runningmike",
+      "score": 109,
+      "comments": 37,
+      "url": "https://www.spacex.com/launches/starship-flight-16"
+    },
+    {
+      "title": "Pi Roam",
+      "author": "warthog",
+      "score": 571,
+      "comments": 169,
+      "url": "https://pi.dev/roam"
+    },
+    {
+      "title": "Portugal's largest bank shuts website and app after cyberattack",
+      "author": "pranshuchittora",
+      "score": 75,
+      "comments": 27,
+      "url": "https://www.cgd.pt/"
+    }
+  ]
+}
