@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-22",
+  "timestamp": "2026-12-22T12:38:34.177660-08:00",
+  "product_hunt": [
+    {
+      "name": "Kimi K3.2 Flash",
+      "tagline": "Kimi’s first Flash model for everyday work",
+      "link": "https://www.producthunt.com/products/kimi-ai-assistant"
+    },
+    {
+      "name": "Suno Studio 2.1",
+      "tagline": "More control over video, vocals, and tools.",
+      "link": "https://www.producthunt.com/products/suno"
+    },
+    {
+      "name": "Flowhow",
+      "tagline": "The context layer for how your company works",
+      "link": "https://www.producthunt.com/products/flowhow"
+    },
+    {
+      "name": "Hinode",
+      "tagline": "Cloud GPUs that keep your setup and pause themselves",
+      "link": "https://www.producthunt.com/products/hinode"
+    },
+    {
+      "name": "MotionUIKit",
+      "tagline": "The design engineer’s eye your AI agent never had",
+      "link": "https://www.producthunt.com/products/motionuikit"
+    }
+  ],
+  "toolify": [],
+  "ai_tools": [],
+  "chrome_extensions": [
+    {
+      "name": "Compose AI: AI-powered Writing Tool",
+      "description": "Accelerate your writing with AI",
+      "users": "N/A",
+      "rating": "3.8/5.0",
+      "link": "https://chromewebstore.google.com/detail/compose-ai-ai-powered-wri/ddlbpiadoechcolndfeaonajmngmhblj"
+    },
+    {
+      "name": "WritePro AI: 50+ AI Writing Tools, Free AI Detector & Grammar Check",
+      "description": "AI writing assistant for emails, blogs, SEO and social media with AI detector and grammar check.",
+      "users": "N/A",
+      "rating": "4.9/5.0",
+      "link": "https://chromewebstore.google.com/detail/writepro-ai-50+-ai-writin/apdcmpdaikhdnelhamcmfdphokkgppie"
+    },
+    {
+      "name": "Grammarly: AI Writing Assistant and Grammar Checker App",
+      "description": "Grammarly for Chrome helps you write with confidence. Get AI support for grammar, clarity, and tone, from first draft to final edit.",
+      "users": "N/A",
+      "rating": "3.8/5.0",
+      "link": "https://chromewebstore.google.com/detail/grammarly-ai-writing-assi/kbfnbcaeplbcioakkpcpgfkobkghlhen"
+    },
+    {
+      "name": "Quillbot: AI Writing Assistant with Humanizer, Paraphraser & AI Detector",
+      "description": "Improve your writing - Detect and Humanize AI content, create images, Paraphrase, Check Grammar, and more!",
+      "users": "N/A",
+      "rating": "4.7/5.0",
+      "link": "https://chromewebstore.google.com/detail/quillbot-ai-writing-assis/iidnbdjijdkbmajdffnidomddglmieko"
+    },
+    {
+      "name": "AI Writing Generator: AIFreeBox",
+      "description": "Free AI Writing Generator: Create content instantly. Transform blogs, emails, and marketing copy with AI-powered writing tools.",
+      "users": "N/A",
+      "rating": "5/5.0",
+      "link": "https://chromewebstore.google.com/detail/ai-writing-generator-aifr/pkpcgkdoppebhnlneefdgncjlgjfngci"
+    }
+  ],
+  "github_trending": [
+    {
+      "name": "NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "today_stars": "2,494 stars today"
+    },
+    {
+      "name": "google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "today_stars": "2,300 stars today"
+    },
+    {
+      "name": "deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "today_stars": "568 stars today"
+    },
+    {
+      "name": "kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "today_stars": "457 stars today"
+    },
+    {
+      "name": "google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "today_stars": "109 stars today"
+    }
+  ],
+  "hacker_news": [
+    {
+      "title": "Starship Caught",
+      "author": "iamronaldo",
+      "score": 222,
+      "comments": 61,
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt"
+    },
+    {
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "author": "notfried",
+      "score": 952,
+      "comments": 191,
+      "url": "https://mistral.ai/news/mistral-discovery/"
+    },
+    {
+      "title": "Ask HN: Are you going to stop using Claude at work?",
+      "author": "iamdamian",
+      "score": 367,
+      "comments": 356,
+      "url": "https://news.ycombinator.com/item?id=51010756"
+    },
+    {
+      "title": "New York governor vetoes threat to the open web",
+      "author": "hn_acker",
+      "score": 39,
+      "comments": 1,
+      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web"
+    },
+    {
+      "title": "Linux on Apple Silicon M1-M6",
+      "author": "jgoyvaerts",
+      "score": 606,
+      "comments": 497,
+      "url": "https://aurorasilicon.org/"
+    }
+  ]
+}
