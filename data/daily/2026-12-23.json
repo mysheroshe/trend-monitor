@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-23",
+  "timestamp": "2026-12-23T12:18:49.616062-08:00",
+  "product_hunt": [
+    {
+      "name": "Playyy",
+      "tagline": "Create editable designs, decks & sites on one AI canvas",
+      "link": "https://www.producthunt.com/products/playyy"
+    },
+    {
+      "name": "TraceX",
+      "tagline": "Record a bug, get the root cause and the fix",
+      "link": "https://www.producthunt.com/products/tracex"
+    },
+    {
+      "name": "Ideogram 4.6 Layerize",
+      "tagline": "Turn any flat image into editable layers, text included",
+      "link": "https://www.producthunt.com/products/ideogram"
+    },
+    {
+      "name": "Starship Tracker",
+      "tagline": "See where SpaceX's Starship is and replay every flight",
+      "link": "https://www.producthunt.com/products/starship-tracker"
+    },
+    {
+      "name": "Claude 3D Builds",
+      "tagline": "Describe an object and get a 3D model you can print",
+      "link": "https://www.producthunt.com/products/claude"
+    }
+  ],
+  "toolify": [],
+  "ai_tools": [],
+  "chrome_extensions": [
+    {
+      "name": "Sider: AI Sidebar with Chat & Browser Agent - ChatGPT, Claude, Gemini",
+      "description": "AI sidebar: ChatGPT, Claude, Gemini & Grok. Automate web tasks, customize sites you use & create AI images/videos.",
+      "users": "N/A",
+      "rating": "4.9/5.0",
+      "link": "https://chromewebstore.google.com/detail/sider-ai-sidebar-with-cha/difoiogjjojoaoomphldepapgpbgkhkb"
+    },
+    {
+      "name": "AI Chat",
+      "description": "Use AI ChatBot for instant access to Anthropic Claude, ChatGpt and Gemini models.",
+      "users": "N/A",
+      "rating": "5/5.0",
+      "link": "https://chromewebstore.google.com/detail/ai-chat/pffdhhfimgbjinhhniodkcfnjncibagl"
+    },
+    {
+      "name": "AI Chat Sync",
+      "description": "Quickly open AI websites and chat with multiple AIs concurrently",
+      "users": "N/A",
+      "rating": "5/5.0",
+      "link": "https://chromewebstore.google.com/detail/ai-chat-sync/afjalhepkaledpiempnidkhijjaolffi"
+    },
+    {
+      "name": "Chat with all AI models (Gemini, Claude, DeepSeek…) & AI Agents | AITOPIA",
+      "description": "AI Agent Marketplace & AI Sidebar with all AI models (Gemini, Claude, DeepSeek & more) and hundreds of AI Agents",
+      "users": "N/A",
+      "rating": "4.8/5.0",
+      "link": "https://chromewebstore.google.com/detail/chat-with-all-ai-models-g/becfinhbfclcgokjlobojlnldbfillpf"
+    },
+    {
+      "name": "AI Chat Navigator",
+      "description": "Jump through AI chats, save prompts, and refine drafts locally in your browser.",
+      "users": "N/A",
+      "rating": "3.5/5.0",
+      "link": "https://chromewebstore.google.com/detail/ai-chat-navigator/jnoonpeekddinkiecaonhocaflcgbhap"
+    }
+  ],
+  "github_trending": [
+    {
+      "name": "NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "today_stars": "2,976 stars today"
+    },
+    {
+      "name": "google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "today_stars": "1,059 stars today"
+    },
+    {
+      "name": "deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "today_stars": "494 stars today"
+    },
+    {
+      "name": "google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "today_stars": "430 stars today"
+    },
+    {
+      "name": "HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "today_stars": "744 stars today"
+    }
+  ],
+  "hacker_news": [
+    {
+      "title": "Shellvetica",
+      "author": "samwho",
+      "score": 532,
+      "comments": 92,
+      "url": "https://eieio.games/shellvetica/"
+    },
+    {
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "author": "hubraumhugo",
+      "score": 158,
+      "comments": 73,
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/"
+    },
+    {
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "author": "solaarphunk",
+      "score": 194,
+      "comments": 86,
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/"
+    },
+    {
+      "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
+      "author": "marcyb5st",
+      "score": 27,
+      "comments": 25,
+      "url": "https://gpumart.com/listings"
+    },
+    {
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "author": "erfanzar",
+      "score": 266,
+      "comments": 74,
+      "url": "https://github.com/erfanzar/inferrex"
+    }
+  ]
+}
