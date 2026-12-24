@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-24",
+  "timestamp": "2026-12-24T12:22:44.126951-08:00",
+  "product_hunt": [
+    {
+      "name": "21st",
+      "tagline": "Teach your coding agent your design taste",
+      "link": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers"
+    },
+    {
+      "name": "Prismfold",
+      "tagline": "A kaleidoscope camera you play by folding your iPhone",
+      "link": "https://www.producthunt.com/products/prismfold"
+    },
+    {
+      "name": "Skylight",
+      "tagline": "The best open source dynamic island for Windows, Mac & Linux",
+      "link": "https://www.producthunt.com/products/skylight-5"
+    },
+    {
+      "name": "n8n Werk",
+      "tagline": "Run coding agents and bots in one open-source workspace",
+      "link": "https://www.producthunt.com/products/n8n-io"
+    },
+    {
+      "name": "OpenSurgery",
+      "tagline": "Take over a simulated gallbladder operation in your browser",
+      "link": "https://www.producthunt.com/products/opensurgery"
+    }
+  ],
+  "toolify": [],
+  "ai_tools": [],
+  "chrome_extensions": [
+    {
+      "name": "Agentic Workflow",
+      "description": "Build no-code AI workflows that extract page data, automate web actions, and connect your tools.",
+      "users": "N/A",
+      "rating": "0/5.0",
+      "link": "https://chromewebstore.google.com/detail/agentic-workflow/linlkeaipfpnhddjkpcbmldionajfifa"
+    },
+    {
+      "name": "Grok Automation Tools - Grok Auto Workflow",
+      "description": "Free local batch prompt automation, media workflows, and downloads for Grok.com.",
+      "users": "N/A",
+      "rating": "4.4/5.0",
+      "link": "https://chromewebstore.google.com/detail/grok-automation-tools-gro/dnapbpgalicpcmafibnpfhbpleikagnh"
+    },
+    {
+      "name": "GHL Workflows JSON Exporter",
+      "description": "Export and import GHL workflow templates with a polished JSON editor. License support: https://ghlworkflowspro.fiftydevs.com",
+      "users": "N/A",
+      "rating": "4.5/5.0",
+      "link": "https://chromewebstore.google.com/detail/ghl-workflows-json-export/epnhegdiefihpjkgjkfmnkkobkhmfepk"
+    },
+    {
+      "name": "n8n Workflow Generator",
+      "description": "AI-powered n8n workflow builder, describe what you need, get a ready-to-use workflow on your canvas.",
+      "users": "N/A",
+      "rating": "5/5.0",
+      "link": "https://chromewebstore.google.com/detail/n8n-workflow-generator/obccapdjcgifbkomebcmmgbjckikanph"
+    },
+    {
+      "name": "Workflow Tracker – Auto Step Documentation",
+      "description": "Record browser actions and instantly generate step-by-step workflow documentation.",
+      "users": "N/A",
+      "rating": "0/5.0",
+      "link": "https://chromewebstore.google.com/detail/workflow-tracker-%E2%80%93-auto-s/gngoopdkhfajabkfjekdoeeonbdknkfb"
+    }
+  ],
+  "github_trending": [
+    {
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "today_stars": "1,267 stars today"
+    },
+    {
+      "name": "google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "today_stars": "550 stars today"
+    },
+    {
+      "name": "google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "today_stars": "265 stars today"
+    },
+    {
+      "name": "NVIDIA/NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "today_stars": "1,654 stars today"
+    },
+    {
+      "name": "earendil-works/pi",
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "today_stars": "424 stars today"
+    }
+  ],
+  "hacker_news": [
+    {
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "author": "jorispeeters",
+      "score": 390,
+      "comments": 172,
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
+    },
+    {
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "author": "trollied",
+      "score": 306,
+      "comments": 137,
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/"
+    },
+    {
+      "title": "Getting Started with Open Models",
+      "author": "abalashov",
+      "score": 171,
+      "comments": 20,
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0"
+    },
+    {
+      "title": "An Ode to Header Files",
+      "author": "faresahmed",
+      "score": 55,
+      "comments": 29,
+      "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html"
+    },
+    {
+      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+      "author": "Jimmc414",
+      "score": 111,
+      "comments": 39,
+      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records"
+    }
+  ]
+}
