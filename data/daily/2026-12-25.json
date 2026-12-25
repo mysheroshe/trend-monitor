@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-25",
+  "timestamp": "2026-12-25T12:20:03.685825-08:00",
+  "product_hunt": [
+    {
+      "name": "Hunted Space 3",
+      "tagline": "Your Product Hunt HQ: early stats, insights and dashboards",
+      "link": "https://www.producthunt.com/products/hunted-space"
+    },
+    {
+      "name": "Apps in ElevenCreative",
+      "tagline": "Turn the creative work you repeat into a one-click tool",
+      "link": "https://www.producthunt.com/products/elevencreative-by-elevenlabs"
+    },
+    {
+      "name": "Sound Generation in ChatGPT and Codex",
+      "tagline": "Generate realistic sound for games, videos and animations",
+      "link": "https://www.producthunt.com/products/chatgpt"
+    },
+    {
+      "name": "Bun 1.5",
+      "tagline": "Compile TypeScript and JavaScript to native executables",
+      "link": "https://www.producthunt.com/products/bun-4"
+    },
+    {
+      "name": "Comilla",
+      "tagline": "Type on your Mac by moving your lips, no microphone",
+      "link": "https://www.producthunt.com/products/comilla"
+    }
+  ],
+  "toolify": [],
+  "ai_tools": [],
+  "chrome_extensions": [
+    {
+      "name": "Compose AI: AI-powered Writing Tool",
+      "description": "Accelerate your writing with AI",
+      "users": "N/A",
+      "rating": "3.8/5.0",
+      "link": "https://chromewebstore.google.com/detail/compose-ai-ai-powered-wri/ddlbpiadoechcolndfeaonajmngmhblj"
+    },
+    {
+      "name": "WritePro AI: 50+ AI Writing Tools, Free AI Detector & Grammar Check",
+      "description": "AI writing assistant for emails, blogs, SEO and social media with AI detector and grammar check.",
+      "users": "N/A",
+      "rating": "4.9/5.0",
+      "link": "https://chromewebstore.google.com/detail/writepro-ai-50+-ai-writin/apdcmpdaikhdnelhamcmfdphokkgppie"
+    },
+    {
+      "name": "Grammarly: AI Writing Assistant and Grammar Checker App",
+      "description": "Grammarly for Chrome helps you write with confidence. Get AI support for grammar, clarity, and tone, from first draft to final edit.",
+      "users": "N/A",
+      "rating": "3.8/5.0",
+      "link": "https://chromewebstore.google.com/detail/grammarly-ai-writing-assi/kbfnbcaeplbcioakkpcpgfkobkghlhen"
+    },
+    {
+      "name": "Quillbot: AI Writing Assistant with Humanizer, Paraphraser & AI Detector",
+      "description": "Improve your writing - Detect and Humanize AI content, create images, Paraphrase, Check Grammar, and more!",
+      "users": "N/A",
+      "rating": "4.7/5.0",
+      "link": "https://chromewebstore.google.com/detail/quillbot-ai-writing-assis/iidnbdjijdkbmajdffnidomddglmieko"
+    },
+    {
+      "name": "AI Writing Generator: AIFreeBox",
+      "description": "Free AI Writing Generator: Create content instantly. Transform blogs, emails, and marketing copy with AI-powered writing tools.",
+      "users": "N/A",
+      "rating": "5/5.0",
+      "link": "https://chromewebstore.google.com/detail/ai-writing-generator-aifr/pkpcgkdoppebhnlneefdgncjlgjfngci"
+    }
+  ],
+  "github_trending": [
+    {
+      "name": "Thysrael/Horizon",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "today_stars": "1,026 stars today"
+    },
+    {
+      "name": "ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "today_stars": "2,386 stars today"
+    },
+    {
+      "name": "google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "today_stars": "882 stars today"
+    },
+    {
+      "name": "alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "today_stars": "455 stars today"
+    },
+    {
+      "name": "mlflow/mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "today_stars": "95 stars today"
+    }
+  ],
+  "hacker_news": [
+    {
+      "title": "Freenet 1.0: Freenet is a decentralized replacement for the World Wide Web",
+      "author": "theanonymousone",
+      "score": 215,
+      "comments": 63,
+      "url": "https://freenet.org/about/news/freenet-1-0/"
+    },
+    {
+      "title": "Jev 1.16 Released",
+      "author": "solatic",
+      "score": 48,
+      "comments": 20,
+      "url": "https://typesafe.ai/blog/jev-1-16"
+    },
+    {
+      "title": "Inference Cooperative is AI under users' control",
+      "author": "ntnsndr",
+      "score": 190,
+      "comments": 72,
+      "url": "https://docs.inference.coop/"
+    },
+    {
+      "title": "The Grug Brained Developer (2022)",
+      "author": "tosh",
+      "score": 486,
+      "comments": 169,
+      "url": "https://grugbrain.dev/"
+    },
+    {
+      "title": "Found a backdoor on my NixOS laptop",
+      "author": "aendruk",
+      "score": 417,
+      "comments": 298,
+      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793"
+    }
+  ]
+}
