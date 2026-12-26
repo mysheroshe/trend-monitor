@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-26",
+  "timestamp": "2026-12-26T11:13:18.756481-08:00",
+  "product_hunt": [
+    {
+      "name": "SolidCraft",
+      "tagline": "Open-source 3D CAD for you and your coding agent",
+      "link": "https://www.producthunt.com/products/solidcraft"
+    },
+    {
+      "name": "Google Stitch Skills",
+      "tagline": "Give AI coding agents the power of Google Stitch",
+      "link": "https://www.producthunt.com/products/stitch-by-google"
+    },
+    {
+      "name": "Vercel Racing Club",
+      "tagline": "Race against drivers trained by leading AI models",
+      "link": "https://www.producthunt.com/products/vercel"
+    },
+    {
+      "name": "Second Brain for AI 4.2",
+      "tagline": "One open-source memory for Claude, ChatGPT and Cursor",
+      "link": "https://www.producthunt.com/products/second-brain-cloudflare"
+    },
+    {
+      "name": "ThinkRail",
+      "tagline": "the agentic IDE that gets better every time you use it",
+      "link": "https://www.producthunt.com/products/thinkrail"
+    }
+  ],
+  "toolify": [],
+  "ai_tools": [],
+  "chrome_extensions": [
+    {
+      "name": "HARPA AI: Web Automation with ChatGPT, Claude, Gemini, Grok",
+      "description": "Free AI sidebar with ChatGPT, Claude, Gemini & DeepSeek. 100+ commands to automate, monitor prices, summarize & write.",
+      "users": "N/A",
+      "rating": "4.5/5.0",
+      "link": "https://chromewebstore.google.com/detail/harpa-ai-web-automation-w/eanggfilgoajaocelnaflolkadkeghjp"
+    },
+    {
+      "name": "vTech Automation",
+      "description": "vTech automation will help user to automate such processes which requires human involvement.",
+      "users": "N/A",
+      "rating": "5/5.0",
+      "link": "https://chromewebstore.google.com/detail/vtech-automation/jbjkfjnokaapdlpiaaeamokdacnieagh"
+    },
+    {
+      "name": "Veo Automation: VEO & Nano Banana Google Flow",
+      "description": "Veo Automation for Google Flow — free bulk VEO 3 & Nano Banana generation, auto-download 4K, batch prompt queue at scale.",
+      "users": "N/A",
+      "rating": "4.7/5.0",
+      "link": "https://chromewebstore.google.com/detail/veo-automation-veo-nano-b/lnadnaegfljibehcgclljdefggflfpkn"
+    },
+    {
+      "name": "Botz Automation",
+      "description": "Extension for botz capture and recorder services",
+      "users": "N/A",
+      "rating": "5/5.0",
+      "link": "https://chromewebstore.google.com/detail/botz-automation/ancgeemepmfnajagdicjmccinmnnclfa"
+    },
+    {
+      "name": "Ranorex Automation",
+      "description": "Ranorex automation support.",
+      "users": "N/A",
+      "rating": "0/5.0",
+      "link": "https://chromewebstore.google.com/detail/ranorex-automation/gloodibamhhfeodllcjhkdnlgcbihlcp"
+    }
+  ],
+  "github_trending": [
+    {
+      "name": "Thysrael/Horizon",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "today_stars": "1,295 stars today"
+    },
+    {
+      "name": "0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "today_stars": "519 stars today"
+    },
+    {
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "today_stars": "1,280 stars today"
+    },
+    {
+      "name": "google/or-tools",
+      "description": "Google's Operations Research tools:",
+      "today_stars": "247 stars today"
+    },
+    {
+      "name": "kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "today_stars": "1,377 stars today"
+    }
+  ],
+  "hacker_news": [
+    {
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "author": "ksec",
+      "score": 358,
+      "comments": 137,
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+    },
+    {
+      "title": "Everyone is building something and no one is using anything",
+      "author": "thelamer",
+      "score": 665,
+      "comments": 463,
+      "url": "https://news.ycombinator.com/item?id=51061881"
+    },
+    {
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "author": "geox",
+      "score": 76,
+      "comments": 2,
+      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial"
+    },
+    {
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "author": "acossta",
+      "score": 49,
+      "comments": 5,
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"
+    },
+    {
+      "title": "Global Blackboard service outage due to security incident",
+      "author": "dwm",
+      "score": 77,
+      "comments": 22,
+      "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq"
+    }
+  ]
+}
