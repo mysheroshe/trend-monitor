@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-27",
+  "timestamp": "2026-12-27T11:18:05.953377-08:00",
+  "product_hunt": [
+    {
+      "name": "Traversal: Remote Desktop",
+      "tagline": "Remote Desktop for Mac on iPhone",
+      "link": "https://www.producthunt.com/products/traversal-remote-desktop"
+    },
+    {
+      "name": "Blood Browser",
+      "tagline": "A 26 MB headless browser written from scratch in Blood",
+      "link": "https://www.producthunt.com/products/blood-browser"
+    },
+    {
+      "name": "T3 Code v0.1.18",
+      "tagline": "Run all your coding agents from one open source app",
+      "link": "https://www.producthunt.com/products/t3-code"
+    },
+    {
+      "name": "Tower of HN",
+      "tagline": "Walk into Hacker News and hear the comments out loud",
+      "link": "https://www.producthunt.com/products/tower-of-hn"
+    },
+    {
+      "name": "Reverse API Engineer",
+      "tagline": "Turn websites into typed API clients",
+      "link": "https://www.producthunt.com/products/reverse-api-engineer"
+    }
+  ],
+  "toolify": [],
+  "ai_tools": [],
+  "chrome_extensions": [
+    {
+      "name": "React Developer Tools",
+      "description": "Adds React debugging tools to the Chrome Developer Tools.\n\nCreated from revision e94ff830eb.",
+      "users": "N/A",
+      "rating": "3.5/5.0",
+      "link": "https://chromewebstore.google.com/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi"
+    },
+    {
+      "name": "Web Developer",
+      "description": "Adds a toolbar button with various web developer tools.",
+      "users": "N/A",
+      "rating": "4.3/5.0",
+      "link": "https://chromewebstore.google.com/detail/web-developer/bfbameneiokkgbdmiekhjnmfkcnldhhm"
+    },
+    {
+      "name": "Preact Developer Tools",
+      "description": "Adds debugging tools for Preact to Chrome",
+      "users": "N/A",
+      "rating": "4.5/5.0",
+      "link": "https://chromewebstore.google.com/detail/preact-developer-tools/ilcajpmogmhpliinlbcdebhbcanbghmd"
+    },
+    {
+      "name": "Next Experience Developer Tools",
+      "description": "Debugging/Profiling tools for your ServiceNow Next Experiences.",
+      "users": "N/A",
+      "rating": "4.4/5.0",
+      "link": "https://chromewebstore.google.com/detail/next-experience-developer/ilkodijinjhpdnnfpccijledlapkfmhc"
+    },
+    {
+      "name": "Make DevTool",
+      "description": "Inspect your scenarios in Make at a glance!",
+      "users": "N/A",
+      "rating": "3.8/5.0",
+      "link": "https://chromewebstore.google.com/detail/make-devtool/ainnemkhpnjgkhcdkfbhmlenkhehmfhi"
+    }
+  ],
+  "github_trending": [
+    {
+      "name": "Thysrael/Horizon",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "today_stars": "1,578 stars today"
+    },
+    {
+      "name": "0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "today_stars": "770 stars today"
+    },
+    {
+      "name": "Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "today_stars": "1,925 stars today"
+    },
+    {
+      "name": "sergebulaev/linkedin-skills",
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "today_stars": "679 stars today"
+    },
+    {
+      "name": "google/or-tools",
+      "description": "Google's Operations Research tools:",
+      "today_stars": "645 stars today"
+    }
+  ],
+  "hacker_news": [
+    {
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "author": "matthewmatthew",
+      "score": 174,
+      "comments": 43,
+      "url": "http://chunkofcoal.com/posts/gpu-json/"
+    },
+    {
+      "title": "Pulling Up the Ladder, Locking Down the Future",
+      "author": "joshstrange",
+      "score": 272,
+      "comments": 120,
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/"
+    },
+    {
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "author": "acossta",
+      "score": 236,
+      "comments": 167,
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+    },
+    {
+      "title": "New Collision Attacks on SHA-512",
+      "author": "quantumauditlab",
+      "score": 422,
+      "comments": 140,
+      "url": "https://eprint.iacr.org/2026/3595"
+    },
+    {
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "author": "_mpn_",
+      "score": 213,
+      "comments": 26,
+      "url": "https://tinyapps.org/"
+    }
+  ]
+}
