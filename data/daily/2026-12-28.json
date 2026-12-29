@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-28",
+  "timestamp": "2026-12-28T16:03:00.662985-08:00",
+  "product_hunt": [
+    {
+      "name": "AIWriteBook",
+      "tagline": "Write, edit, format and distribute books in your voice",
+      "link": "https://www.producthunt.com/products/aiwritebook"
+    },
+    {
+      "name": "Grind",
+      "tagline": "A macOS app for managing your beats and loops",
+      "link": "https://www.producthunt.com/products/grind-4"
+    },
+    {
+      "name": "visiongrep",
+      "tagline": "grep for images, built for AI agents",
+      "link": "https://www.producthunt.com/products/visiongrep"
+    },
+    {
+      "name": "World Model for Agentic Commerce",
+      "tagline": "Stress-test your store checkout with AI agents before launch",
+      "link": "https://www.producthunt.com/products/gordon-world-model"
+    },
+    {
+      "name": "Conjuro",
+      "tagline": "Client calls to tasks to invoices, nothing goes unbilled",
+      "link": "https://www.producthunt.com/products/conjuro"
+    }
+  ],
+  "toolify": [],
+  "ai_tools": [],
+  "chrome_extensions": [
+    {
+      "name": "CPQ Productivity Tools",
+      "description": "On-demand Oracle CPQ tools: Pipeline Viewer, GET-only REST APIs, admin, BOM validation, quote debugging, and BML search.",
+      "users": "N/A",
+      "rating": "5/5.0",
+      "link": "https://chromewebstore.google.com/detail/cpq-productivity-tools/cclcmepgialdphibhiemcncjkcebopba"
+    },
+    {
+      "name": "PiP Pro: Picture-in-Picture productivity tools",
+      "description": "Picture-in-Picture productivity boosting tools. Stream tab contents or take notes- always on top. Stop tab-switching, start working.",
+      "users": "N/A",
+      "rating": "3.8/5.0",
+      "link": "https://chromewebstore.google.com/detail/pip-pro-picture-in-pictur/jgicglkgkeagfglifmofmnongfnpbkjc"
+    },
+    {
+      "name": "Productivity Tools Pro - Developer and Browser Utilities",
+      "description": "All-in-one offline productivity and developer utility suite with 100+ tools built directly into Chrome.",
+      "users": "N/A",
+      "rating": "5/5.0",
+      "link": "https://chromewebstore.google.com/detail/productivity-tools-pro-de/ffjljgdcdifgkafdkkocjjckaglboela"
+    },
+    {
+      "name": "Website Blocker — Block Sites, Focus Timer & Productivity Tools",
+      "description": "Block distracting websites, schedule focus sessions, and boost productivity. Keyword blocking, profiles, Pomodoro timer & more.",
+      "users": "N/A",
+      "rating": "4.7/5.0",
+      "link": "https://chromewebstore.google.com/detail/website-blocker-%E2%80%94-block-s/kniediipngcpmbmpeacaoinhoeipfina"
+    },
+    {
+      "name": "Pactify: AI Productivity Tools for ChatGPT, Claude & More",
+      "description": "Save conversations, search saved chats, export as Markdown, Word, or PDF, and sync to Notion or Capacities.",
+      "users": "N/A",
+      "rating": "4.6/5.0",
+      "link": "https://chromewebstore.google.com/detail/pactify-ai-productivity-t/epjklkklbfakcddlcnihffeebfecmcea"
+    }
+  ],
+  "github_trending": [
+    {
+      "name": "0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "today_stars": "1,490 stars today"
+    },
+    {
+      "name": "Thysrael/Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "today_stars": "1,851 stars today"
+    },
+    {
+      "name": "thisnick/agent-wechat",
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "today_stars": "873 stars today"
+    },
+    {
+      "name": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "today_stars": "1,547 stars today"
+    },
+    {
+      "name": "NVIDIA/warp",
+      "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "today_stars": "680 stars today"
+    }
+  ],
+  "hacker_news": [
+    {
+      "title": "Time to DeClaude",
+      "author": "hdjY28",
+      "score": 900,
+      "comments": 194,
+      "url": "https://de-claude.net/"
+    },
+    {
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "author": "LawnGnome",
+      "score": 497,
+      "comments": 233,
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
+    },
+    {
+      "title": "Check if Claude's trojan ran on your device",
+      "author": "prototo3",
+      "score": 522,
+      "comments": 165,
+      "url": "https://github.com/LayoutXML/Umber-Finch-check"
+    },
+    {
+      "title": "Fraude – Anthropic Wall of Shame",
+      "author": "hdjY28",
+      "score": 265,
+      "comments": 49,
+      "url": "https://edison-land.github.io/fraude/?lang=en"
+    },
+    {
+      "title": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
+      "author": "p-s-v",
+      "score": 66,
+      "comments": 15,
+      "url": "https://www.petervijeh.com/projects/cuba-strike"
+    }
+  ]
+}
