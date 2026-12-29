@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-29",
+  "timestamp": "2026-12-29T13:40:42.296208-08:00",
+  "product_hunt": [
+    {
+      "name": "Mito Upload Your Existing Labs",
+      "tagline": "Upload your last labs, get a cheaper retest plan",
+      "link": "https://www.producthunt.com/products/mito-health"
+    },
+    {
+      "name": "Ask by AllthingsPM",
+      "tagline": "Ask a product question, see who said it and where",
+      "link": "https://www.producthunt.com/products/all-things-pm-ai-pm-course"
+    },
+    {
+      "name": "Dinghy Chat",
+      "tagline": "Simple, open-source alternative to Crisp and Intercom",
+      "link": "https://www.producthunt.com/products/dinghy-2"
+    },
+    {
+      "name": "Resaved",
+      "tagline": "Every post you saved. One library on your Mac",
+      "link": "https://www.producthunt.com/products/resaved"
+    },
+    {
+      "name": "Vessel",
+      "tagline": "The fastest React framework",
+      "link": "https://www.producthunt.com/products/vessel-10"
+    }
+  ],
+  "toolify": [],
+  "ai_tools": [],
+  "chrome_extensions": [
+    {
+      "name": "Compose AI: AI-powered Writing Tool",
+      "description": "Accelerate your writing with AI",
+      "users": "N/A",
+      "rating": "3.8/5.0",
+      "link": "https://chromewebstore.google.com/detail/compose-ai-ai-powered-wri/ddlbpiadoechcolndfeaonajmngmhblj"
+    },
+    {
+      "name": "WritePro AI: 50+ AI Writing Tools, Free AI Detector & Grammar Check",
+      "description": "AI writing assistant for emails, blogs, SEO and social media with AI detector and grammar check.",
+      "users": "N/A",
+      "rating": "4.9/5.0",
+      "link": "https://chromewebstore.google.com/detail/writepro-ai-50+-ai-writin/apdcmpdaikhdnelhamcmfdphokkgppie"
+    },
+    {
+      "name": "Quillbot: AI Writing Assistant with Humanizer, Paraphraser & AI Detector",
+      "description": "Improve your writing - Detect and Humanize AI content, create images, Paraphrase, Check Grammar, and more!",
+      "users": "N/A",
+      "rating": "4.7/5.0",
+      "link": "https://chromewebstore.google.com/detail/quillbot-ai-writing-assis/iidnbdjijdkbmajdffnidomddglmieko"
+    },
+    {
+      "name": "Grammarly: AI Writing Assistant and Grammar Checker App",
+      "description": "Grammarly for Chrome helps you write with confidence. Get AI support for grammar, clarity, and tone, from first draft to final edit.",
+      "users": "N/A",
+      "rating": "3.8/5.0",
+      "link": "https://chromewebstore.google.com/detail/grammarly-ai-writing-assi/kbfnbcaeplbcioakkpcpgfkobkghlhen"
+    },
+    {
+      "name": "AI Writing Generator: AIFreeBox",
+      "description": "Free AI Writing Generator: Create content instantly. Transform blogs, emails, and marketing copy with AI-powered writing tools.",
+      "users": "N/A",
+      "rating": "5/5.0",
+      "link": "https://chromewebstore.google.com/detail/ai-writing-generator-aifr/pkpcgkdoppebhnlneefdgncjlgjfngci"
+    }
+  ],
+  "github_trending": [
+    {
+      "name": "0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "today_stars": "2,028 stars today"
+    },
+    {
+      "name": "BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "today_stars": "2,514 stars today"
+    },
+    {
+      "name": "Thysrael/Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "today_stars": "1,223 stars today"
+    },
+    {
+      "name": "thisnick/agent-wechat",
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "today_stars": "1,875 stars today"
+    },
+    {
+      "name": "shinyobjectz/raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+      "today_stars": "222 stars today"
+    }
+  ],
+  "hacker_news": [
+    {
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "author": "MrFinch",
+      "score": 230,
+      "comments": 59,
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
+    },
+    {
+      "title": "Unauthorized exfiltration from a testing environment",
+      "author": "acossta",
+      "score": 1336,
+      "comments": 706,
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    },
+    {
+      "title": "Europe's Electricity, Live",
+      "author": "plurby",
+      "score": 436,
+      "comments": 185,
+      "url": "https://380kv.eu/"
+    },
+    {
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "author": "agusnicco",
+      "score": 47,
+      "comments": 9,
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9"
+    },
+    {
+      "title": "We have forgotten that privacy is a means, not a goal [video]",
+      "author": "layer8",
+      "score": 68,
+      "comments": 19,
+      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal"
+    }
+  ]
+}
