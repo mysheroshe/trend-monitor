@@ -254,6 +254,7 @@
     "single-code-general-57f856f8f0": "TEST",
     "single-code-general-585beb94f7": "TEST",
     "single-code-general-595b2b4d85": "TEST",
+    "single-code-general-59865b456a": "TEST",
     "single-code-general-59e0327784": "TEST",
     "single-code-general-59ed1a9230": "TEST",
     "single-code-general-59f32a9e34": "TEST",
@@ -448,6 +449,7 @@
     "single-code-general-d4cdcade30": "TEST",
     "single-code-general-d5dd708bc9": "TEST",
     "single-code-general-d83a509685": "TEST",
+    "single-code-general-d8c52618a2": "TEST",
     "single-code-general-d9fefcc04c": "TEST",
     "single-code-general-d9ffbfac37": "TEST",
     "single-code-general-daeab400ed": "TEST",
@@ -463,6 +465,7 @@
     "single-code-general-deb6ecc8c2": "TEST",
     "single-code-general-decede552e": "TEST",
     "single-code-general-dfc78c2f93": "TEST",
+    "single-code-general-dfdc9ea62d": "TEST",
     "single-code-general-e027c0f016": "TEST",
     "single-code-general-e05b3b06ab": "TEST",
     "single-code-general-e08906a1e0": "TEST",
@@ -471,6 +474,7 @@
     "single-code-general-e27a30903e": "TEST",
     "single-code-general-e2ae85018d": "TEST",
     "single-code-general-e41e7c3b38": "TEST",
+    "single-code-general-e4252d4908": "TEST",
     "single-code-general-e4cd87ccf3": "TEST",
     "single-code-general-e4fdee7946": "TEST",
     "single-code-general-e5866efcc0": "TEST",
@@ -511,6 +515,7 @@
     "single-code-general-feada31852": "TEST",
     "single-code-general-fed7e3772f": "TEST",
     "single-code-general-ff97273905": "TEST",
+    "single-code-general-ffb21ec589": "TEST",
     "single-data-general-0363846238": "WATCH",
     "single-data-general-03a5799af1": "WATCH",
     "single-data-general-206b299008": "TEST",
@@ -688,6 +693,7 @@
     "single-general-directory-302e8c18fb": "WATCH",
     "single-general-directory-30758a391e": "WATCH",
     "single-general-directory-30f55d4c7d": "WATCH",
+    "single-general-directory-31442275ca": "WATCH",
     "single-general-directory-318a1421ae": "WATCH",
     "single-general-directory-32c6abb180": "WATCH",
     "single-general-directory-3356de19b9": "WATCH",
@@ -743,12 +749,15 @@
     "single-general-directory-5752aa5fd6": "WATCH",
     "single-general-directory-57d69056ba": "WATCH",
     "single-general-directory-596f25569f": "WATCH",
+    "single-general-directory-59b56fd989": "WATCH",
     "single-general-directory-59eb9b89fc": "WATCH",
     "single-general-directory-5abee22523": "WATCH",
     "single-general-directory-5b97d190f4": "WATCH",
     "single-general-directory-5c8ea8c0d9": "WATCH",
     "single-general-directory-5d90842b5c": "WATCH",
+    "single-general-directory-5e1144a0ca": "WATCH",
     "single-general-directory-5ebfef9c05": "WATCH",
+    "single-general-directory-6008d31775": "WATCH",
     "single-general-directory-60d8461013": "WATCH",
     "single-general-directory-6120b43c36": "WATCH",
     "single-general-directory-613dc4bc55": "WATCH",
@@ -769,6 +778,7 @@
     "single-general-directory-67016b685c": "WATCH",
     "single-general-directory-6718283d12": "WATCH",
     "single-general-directory-686e175d2d": "WATCH",
+    "single-general-directory-6930bef91d": "WATCH",
     "single-general-directory-695707f05e": "WATCH",
     "single-general-directory-69c50b95a3": "WATCH",
     "single-general-directory-6a64b055da": "WATCH",
@@ -902,6 +912,7 @@
     "single-general-directory-bbad728e4b": "WATCH",
     "single-general-directory-bbfcf6fefe": "WATCH",
     "single-general-directory-bc439987dd": "WATCH",
+    "single-general-directory-bc8f5cf356": "WATCH",
     "single-general-directory-bdd55077c6": "WATCH",
     "single-general-directory-beacac7197": "WATCH",
     "single-general-directory-bed81ec1a3": "WATCH",
@@ -999,6 +1010,7 @@
     "single-general-directory-fec5d09dac": "WATCH",
     "single-general-directory-ff5152ac6b": "WATCH",
     "single-general-directory-ff686c091c": "WATCH",
+    "single-general-editing-31607599ac": "WATCH",
     "single-general-editing-36adb4edf6": "WATCH",
     "single-general-editing-4c512545ef": "WATCH",
     "single-general-editing-7442f6044f": "WATCH",
@@ -1035,6 +1047,7 @@
     "single-general-finding-50740a59b9": "WATCH",
     "single-general-finding-57b1980bc7": "TEST",
     "single-general-finding-619cbd0d46": "WATCH",
+    "single-general-finding-6221c9f9c7": "WATCH",
     "single-general-finding-69e4be2cf0": "WATCH",
     "single-general-finding-6a249ffc11": "WATCH",
     "single-general-finding-6cc1cae61f": "TEST",
@@ -1316,6 +1329,7 @@
     "single-general-general-b189079016": "WATCH",
     "single-general-general-b29d1e4c06": "WATCH",
     "single-general-general-b5488210d0": "WATCH",
+    "single-general-general-b6e9f9918e": "WATCH",
     "single-general-general-b76653773e": "WATCH",
     "single-general-general-b7b4e44e38": "WATCH",
     "single-general-general-b80d5dc1f8": "TEST",
@@ -1417,6 +1431,7 @@
     "single-general-generation-4371a653a5": "TEST",
     "single-general-generation-45d79ad303": "WATCH",
     "single-general-generation-4dec252042": "WATCH",
+    "single-general-generation-4e77f2ce30": "TEST",
     "single-general-generation-4eccbb8335": "WATCH",
     "single-general-generation-51716bb55e": "WATCH",
     "single-general-generation-526fe89d91": "WATCH",
@@ -1441,6 +1456,7 @@
     "single-general-generation-98adcd210f": "WATCH",
     "single-general-generation-9a3c331b49": "WATCH",
     "single-general-generation-9bd8118601": "WATCH",
+    "single-general-generation-a50ab1105a": "WATCH",
     "single-general-generation-a57af7ec52": "TEST",
     "single-general-generation-a8b5945859": "WATCH",
     "single-general-generation-ab36661366": "WATCH",
@@ -1521,10 +1537,12 @@
     "single-general-tracking-94c1a0169d": "WATCH",
     "single-general-tracking-94fe3eb8ef": "WATCH",
     "single-general-tracking-97700e18f8": "WATCH",
+    "single-general-tracking-a009f7b84f": "WATCH",
     "single-general-tracking-a879072ec1": "WATCH",
     "single-general-tracking-b168f7dec5": "WATCH",
     "single-general-tracking-b8dd03bc32": "WATCH",
     "single-general-tracking-c67c89cdf5": "WATCH",
+    "single-general-tracking-c6b179f326": "WATCH",
     "single-general-tracking-c85dacd2cb": "WATCH",
     "single-general-tracking-cdfb94f6c9": "WATCH",
     "single-general-tracking-ceb9d1f13e": "WATCH",
@@ -1542,6 +1560,7 @@
     "single-general-translation-be5f03b4b9": "SKIP",
     "single-general-translation-f3aa846db7": "SKIP",
     "single-general-writing-52976f8630": "SKIP",
+    "single-general-writing-cd2f5f1f07": "SKIP",
     "single-general-writing-f2e7ca8f30": "SKIP",
     "single-text-general-325d89e7ff": "WATCH",
     "single-text-general-3e525933bb": "WATCH",
@@ -1565,6 +1584,7 @@
     "spreadsheet-general": "WATCH",
     "sticker-generation": "TEST",
     "tattoo-directory": "WATCH",
+    "text-analysis": "WATCH",
     "text-changing": "WATCH",
     "text-directory": "WATCH",
     "text-editing": "WATCH",
@@ -1606,7 +1626,7 @@
     "website-writing": "TEST"
   },
   "records": {},
-  "updated_at": "2026-12-29T13:40:42-08:00",
+  "updated_at": "2026-12-30T13:02:15-08:00",
   "verdict_history": [
     {
       "cluster_id": "single-general-finding-6cc1cae61f",
@@ -13353,6 +13373,146 @@
       "new_verdict": "TEST",
       "previous_verdict": null,
       "reason": "COMMUNITY acquisition fits this user (MEDIUM); COMMUNITY channel is viable; demand still unproven"
+    },
+    {
+      "cluster_id": "single-code-general-59865b456a",
+      "date": "2026-12-30",
+      "new_verdict": "TEST",
+      "previous_verdict": null,
+      "reason": "strong solo-builder fit (91/100); PLATFORM_MARKETPLACE acquisition fits this user (STRONG)"
+    },
+    {
+      "cluster_id": "single-code-general-d8c52618a2",
+      "date": "2026-12-30",
+      "new_verdict": "TEST",
+      "previous_verdict": null,
+      "reason": "strong solo-builder fit (91/100); PLATFORM_MARKETPLACE acquisition fits this user (STRONG)"
+    },
+    {
+      "cluster_id": "single-general-directory-5e1144a0ca",
+      "date": "2026-12-30",
+      "new_verdict": "WATCH",
+      "previous_verdict": null,
+      "reason": "strong solo-builder fit (83/100); low operating cost"
+    },
+    {
+      "cluster_id": "single-general-directory-bc8f5cf356",
+      "date": "2026-12-30",
+      "new_verdict": "WATCH",
+      "previous_verdict": null,
+      "reason": "strong solo-builder fit (83/100); low operating cost"
+    },
+    {
+      "cluster_id": "single-general-editing-31607599ac",
+      "date": "2026-12-30",
+      "new_verdict": "WATCH",
+      "previous_verdict": null,
+      "reason": "strong solo-builder fit (83/100); low operating cost"
+    },
+    {
+      "cluster_id": "single-general-finding-6221c9f9c7",
+      "date": "2026-12-30",
+      "new_verdict": "WATCH",
+      "previous_verdict": null,
+      "reason": "strong solo-builder fit (83/100); low operating cost"
+    },
+    {
+      "cluster_id": "single-general-tracking-a009f7b84f",
+      "date": "2026-12-30",
+      "new_verdict": "WATCH",
+      "previous_verdict": null,
+      "reason": "strong solo-builder fit (83/100); low operating cost"
+    },
+    {
+      "cluster_id": "single-general-writing-cd2f5f1f07",
+      "date": "2026-12-30",
+      "new_verdict": "SKIP",
+      "previous_verdict": null,
+      "reason": "strong solo-builder fit (83/100); low operating cost"
+    },
+    {
+      "cluster_id": "single-general-directory-59b56fd989",
+      "date": "2026-12-30",
+      "new_verdict": "WATCH",
+      "previous_verdict": null,
+      "reason": "strong solo-builder fit (81/100); low operating cost"
+    },
+    {
+      "cluster_id": "single-general-directory-6008d31775",
+      "date": "2026-12-30",
+      "new_verdict": "WATCH",
+      "previous_verdict": null,
+      "reason": "strong solo-builder fit (81/100); low operating cost"
+    },
+    {
+      "cluster_id": "single-general-directory-6930bef91d",
+      "date": "2026-12-30",
+      "new_verdict": "WATCH",
+      "previous_verdict": null,
+      "reason": "strong solo-builder fit (79/100); SEO acquisition fits this user (MEDIUM)"
+    },
+    {
+      "cluster_id": "single-general-tracking-c6b179f326",
+      "date": "2026-12-30",
+      "new_verdict": "WATCH",
+      "previous_verdict": null,
+      "reason": "strong solo-builder fit (79/100); SEO acquisition fits this user (MEDIUM)"
+    },
+    {
+      "cluster_id": "text-analysis",
+      "date": "2026-12-30",
+      "new_verdict": "WATCH",
+      "previous_verdict": null,
+      "reason": "strong solo-builder fit (79/100); SEO acquisition fits this user (MEDIUM)"
+    },
+    {
+      "cluster_id": "single-code-general-e4252d4908",
+      "date": "2026-12-30",
+      "new_verdict": "TEST",
+      "previous_verdict": null,
+      "reason": "strong solo-builder fit (77/100); COMMUNITY acquisition fits this user (MEDIUM)"
+    },
+    {
+      "cluster_id": "single-code-general-ffb21ec589",
+      "date": "2026-12-30",
+      "new_verdict": "TEST",
+      "previous_verdict": null,
+      "reason": "strong solo-builder fit (77/100); COMMUNITY acquisition fits this user (MEDIUM)"
+    },
+    {
+      "cluster_id": "single-general-general-b6e9f9918e",
+      "date": "2026-12-30",
+      "new_verdict": "WATCH",
+      "previous_verdict": null,
+      "reason": "strong solo-builder fit (77/100); low operating cost"
+    },
+    {
+      "cluster_id": "single-general-generation-a50ab1105a",
+      "date": "2026-12-30",
+      "new_verdict": "WATCH",
+      "previous_verdict": null,
+      "reason": "strong solo-builder fit (77/100); low operating cost"
+    },
+    {
+      "cluster_id": "single-general-directory-31442275ca",
+      "date": "2026-12-30",
+      "new_verdict": "WATCH",
+      "previous_verdict": null,
+      "reason": "strong solo-builder fit (75/100); SEO acquisition fits this user (MEDIUM)"
+    },
+    {
+      "cluster_id": "single-code-general-dfdc9ea62d",
+      "date": "2026-12-30",
+      "new_verdict": "TEST",
+      "previous_verdict": null,
+      "reason": "PLATFORM_MARKETPLACE acquisition fits this user (STRONG); low operating cost"
+    },
+    {
+      "cluster_id": "single-general-generation-4e77f2ce30",
+      "date": "2026-12-30",
+      "new_verdict": "TEST",
+      "previous_verdict": null,
+      "reason": "COMMUNITY acquisition fits this user (MEDIUM); low operating cost"
     }
   ],
   "version": 1

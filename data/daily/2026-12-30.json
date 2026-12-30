@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-30",
+  "timestamp": "2026-12-30T13:02:14.689847-08:00",
+  "product_hunt": [
+    {
+      "name": "Wislet",
+      "tagline": "Your weather as a small living 3D island",
+      "link": "https://www.producthunt.com/products/wislet"
+    },
+    {
+      "name": "Tencent Hy Hypa",
+      "tagline": "Coding-agent harnesses, adapted to control robots",
+      "link": "https://www.producthunt.com/products/hunyuan-a13b"
+    },
+    {
+      "name": "Outpost",
+      "tagline": "Security for the machines that build software",
+      "link": "https://www.producthunt.com/products/outpost-7"
+    },
+    {
+      "name": "Tesser",
+      "tagline": "A cloud machine for every coding agent and worktree",
+      "link": "https://www.producthunt.com/products/tesser-2"
+    },
+    {
+      "name": "Bloodmotion",
+      "tagline": "Open-source software to turn HTML to video without a browser",
+      "link": "https://www.producthunt.com/products/bloodmotion"
+    }
+  ],
+  "toolify": [],
+  "ai_tools": [],
+  "chrome_extensions": [
+    {
+      "name": "Monica: All-In-One AI Assist & Smartest  AI Agent",
+      "description": "One stop AI Assistant with GPT, Claude, Gemini: Chat, Write, Translate, Search, Summarize, image generator, video generation",
+      "users": "N/A",
+      "rating": "4.8/5.0",
+      "link": "https://chromewebstore.google.com/detail/monica-all-in-one-ai-assi/ofpnmcalabcbjgholdjcjblkibolbppb"
+    },
+    {
+      "name": "GPTZero: AI Detection & Writing Replay",
+      "description": "Bring AI detection, citation checks, live essay feedback, and writing replays directly into Google Docs and your workflow.",
+      "users": "N/A",
+      "rating": "4.6/5.0",
+      "link": "https://chromewebstore.google.com/detail/gptzero-ai-detection-writ/kgobeoibakoahbfnlficpmibdbkdchap"
+    },
+    {
+      "name": "Kiwi Tab - New Tab Page with Widgets & AI",
+      "description": "A modern homescreen with widgets, AI search, Live Backgrounds and more",
+      "users": "N/A",
+      "rating": "5/5.0",
+      "link": "https://chromewebstore.google.com/detail/kiwi-tab-new-tab-page-wit/eejoooaokbndcbilebhdhaedjcebloom"
+    },
+    {
+      "name": "Chat with all AI models (Gemini, Claude, DeepSeek…) & AI Agents | AITOPIA",
+      "description": "AI Agent Marketplace & AI Sidebar with all AI models (Gemini, Claude, DeepSeek & more) and hundreds of AI Agents",
+      "users": "N/A",
+      "rating": "4.8/5.0",
+      "link": "https://chromewebstore.google.com/detail/chat-with-all-ai-models-g/becfinhbfclcgokjlobojlnldbfillpf"
+    },
+    {
+      "name": "HARPA AI: Web Automation with ChatGPT, Claude, Gemini, Grok",
+      "description": "Free AI sidebar with ChatGPT, Claude, Gemini & DeepSeek. 100+ commands to automate, monitor prices, summarize & write.",
+      "users": "N/A",
+      "rating": "4.5/5.0",
+      "link": "https://chromewebstore.google.com/detail/harpa-ai-web-automation-w/eanggfilgoajaocelnaflolkadkeghjp"
+    }
+  ],
+  "github_trending": [
+    {
+      "name": "cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "today_stars": "2,631 stars today"
+    },
+    {
+      "name": "0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "today_stars": "2,252 stars today"
+    },
+    {
+      "name": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "today_stars": "1,703 stars today"
+    },
+    {
+      "name": "OpenBMB/VoxCPM",
+      "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+      "today_stars": "487 stars today"
+    },
+    {
+      "name": "pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "today_stars": "1,077 stars today"
+    }
+  ],
+  "hacker_news": [
+    {
+      "title": "Ladybird is now available for Windows",
+      "author": "frabjoused",
+      "score": 635,
+      "comments": 297,
+      "url": "https://ladybird.org/posts/windows-alpha/"
+    },
+    {
+      "title": "RSS is the best social media network/platform/protocol",
+      "author": "speckx",
+      "score": 78,
+      "comments": 25,
+      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html"
+    },
+    {
+      "title": "How LLMs work, an intuitive and visual guide",
+      "author": "jonathanhuang",
+      "score": 443,
+      "comments": 89,
+      "url": "https://www.jonathanlhuang.com/llms/"
+    },
+    {
+      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "author": "amarlearning",
+      "score": 1013,
+      "comments": 689,
+      "url": "https://news.ycombinator.com/item?id=51090202"
+    },
+    {
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "author": "idempotent_",
+      "score": 230,
+      "comments": 71,
+      "url": "https://github.com/xraymemory/shrooms.md"
+    }
+  ]
+}
