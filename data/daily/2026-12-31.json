@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-31",
+  "timestamp": "2026-12-31T13:08:36.837099-08:00",
+  "product_hunt": [
+    {
+      "name": "0security",
+      "tagline": "Open source AI agents that find and fix security holes",
+      "link": "https://www.producthunt.com/products/0security"
+    },
+    {
+      "name": "blood-dav",
+      "tagline": "WebDAV in one binary. Written in Blood.",
+      "link": "https://www.producthunt.com/products/blood-dav"
+    },
+    {
+      "name": "Firecrawl People Search",
+      "tagline": "Search 250M+ people directly in ChatGPT and Claude",
+      "link": "https://www.producthunt.com/products/extract-by-firecrawl"
+    },
+    {
+      "name": "ActionMeshV2 by Meta",
+      "tagline": "Turn a video into a moving 3D model",
+      "link": "https://www.producthunt.com/products/meta"
+    },
+    {
+      "name": "Stem Fission by Meta",
+      "tagline": "Split any song into vocals, drums, bass and the rest",
+      "link": "https://www.producthunt.com/products/meta"
+    }
+  ],
+  "toolify": [],
+  "ai_tools": [],
+  "chrome_extensions": [
+    {
+      "name": "Chat with all AI models (Gemini, Claude, DeepSeek…) & AI Agents | AITOPIA",
+      "description": "AI Agent Marketplace & AI Sidebar with all AI models (Gemini, Claude, DeepSeek & more) and hundreds of AI Agents",
+      "users": "N/A",
+      "rating": "4.8/5.0",
+      "link": "https://chromewebstore.google.com/detail/chat-with-all-ai-models-g/becfinhbfclcgokjlobojlnldbfillpf"
+    },
+    {
+      "name": "AI Chat Sync",
+      "description": "Quickly open AI websites and chat with multiple AIs concurrently",
+      "users": "N/A",
+      "rating": "5/5.0",
+      "link": "https://chromewebstore.google.com/detail/ai-chat-sync/afjalhepkaledpiempnidkhijjaolffi"
+    },
+    {
+      "name": "AI Chat Navigator",
+      "description": "Jump through AI chats, save prompts, and refine drafts locally in your browser.",
+      "users": "N/A",
+      "rating": "3.5/5.0",
+      "link": "https://chromewebstore.google.com/detail/ai-chat-navigator/jnoonpeekddinkiecaonhocaflcgbhap"
+    },
+    {
+      "name": "AI Chat",
+      "description": "Use AI ChatBot for instant access to Anthropic Claude, ChatGpt and Gemini models.",
+      "users": "N/A",
+      "rating": "5/5.0",
+      "link": "https://chromewebstore.google.com/detail/ai-chat/pffdhhfimgbjinhhniodkcfnjncibagl"
+    },
+    {
+      "name": "AI CHAT TRANSFER",
+      "description": "Seamlessly transfer your conversations between ChatGPT, Claude, Gemini, Grok, and more.",
+      "users": "N/A",
+      "rating": "5/5.0",
+      "link": "https://chromewebstore.google.com/detail/ai-chat-transfer/gfeohkmgfphhoodfhiaffmgcoeljhnhp"
+    }
+  ],
+  "github_trending": [
+    {
+      "name": "0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "today_stars": "1,251 stars today"
+    },
+    {
+      "name": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "today_stars": "1,482 stars today"
+    },
+    {
+      "name": "KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "today_stars": "178 stars today"
+    },
+    {
+      "name": "opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "today_stars": "971 stars today"
+    },
+    {
+      "name": "soxoj/maigret",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "today_stars": "134 stars today"
+    }
+  ],
+  "hacker_news": [
+    {
+      "title": "Grok 5",
+      "author": "jdoliner",
+      "score": 111,
+      "comments": 62,
+      "url": "https://spacexsi.com/news/grok-5"
+    },
+    {
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "author": "jasondavies",
+      "score": 199,
+      "comments": 44,
+      "url": "https://river.ai/river-1-base"
+    },
+    {
+      "title": "Claude Sift Beacon Evidence",
+      "author": "saaaaaam",
+      "score": 407,
+      "comments": 491,
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+    },
+    {
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "author": "ff00rr",
+      "score": 1143,
+      "comments": 401,
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+    },
+    {
+      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+      "author": "frabjoused",
+      "score": 40,
+      "comments": 7,
+      "url": "https://orlp.net/blog/anchorsort/"
+    }
+  ]
+}
