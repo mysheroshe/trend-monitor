@@ -1,0 +1,134 @@
+{
+  "date": "2027-01-01",
+  "timestamp": "2027-01-01T13:32:05.476095-08:00",
+  "product_hunt": [
+    {
+      "name": "Graphify",
+      "tagline": "Shared context for your team and AI coding agents",
+      "link": "https://www.producthunt.com/products/graphify-4"
+    },
+    {
+      "name": "Lucebox",
+      "tagline": "Run your coding agents on a box under your desk",
+      "link": "https://www.producthunt.com/products/lucebox"
+    },
+    {
+      "name": "VM Bridge",
+      "tagline": "Run Google Antigravity on cloud VMs that sleep when idle",
+      "link": "https://www.producthunt.com/products/vm-bridge"
+    },
+    {
+      "name": "Autumn",
+      "tagline": "Open-source Skydive alternative: control Windows by voice",
+      "link": "https://www.producthunt.com/products/autumn-5"
+    },
+    {
+      "name": "Sturdy",
+      "tagline": "Workflow automation that doesn't crash in production",
+      "link": "https://www.producthunt.com/products/sturdy-2"
+    }
+  ],
+  "toolify": [],
+  "ai_tools": [],
+  "chrome_extensions": [
+    {
+      "name": "HARPA AI: Web Automation with ChatGPT, Claude, Gemini, Grok",
+      "description": "Free AI sidebar with ChatGPT, Claude, Gemini & DeepSeek. 100+ commands to automate, monitor prices, summarize & write.",
+      "users": "N/A",
+      "rating": "4.5/5.0",
+      "link": "https://chromewebstore.google.com/detail/harpa-ai-web-automation-w/eanggfilgoajaocelnaflolkadkeghjp"
+    },
+    {
+      "name": "vTech Automation",
+      "description": "vTech automation will help user to automate such processes which requires human involvement.",
+      "users": "N/A",
+      "rating": "5/5.0",
+      "link": "https://chromewebstore.google.com/detail/vtech-automation/jbjkfjnokaapdlpiaaeamokdacnieagh"
+    },
+    {
+      "name": "Veo Automation: VEO & Nano Banana Google Flow",
+      "description": "Veo Automation for Google Flow — free bulk VEO 3 & Nano Banana generation, auto-download 4K, batch prompt queue at scale.",
+      "users": "N/A",
+      "rating": "4.7/5.0",
+      "link": "https://chromewebstore.google.com/detail/veo-automation-veo-nano-b/lnadnaegfljibehcgclljdefggflfpkn"
+    },
+    {
+      "name": "Botz Automation",
+      "description": "Extension for botz capture and recorder services",
+      "users": "N/A",
+      "rating": "5/5.0",
+      "link": "https://chromewebstore.google.com/detail/botz-automation/ancgeemepmfnajagdicjmccinmnnclfa"
+    },
+    {
+      "name": "Ranorex Automation",
+      "description": "Ranorex automation support.",
+      "users": "N/A",
+      "rating": "0/5.0",
+      "link": "https://chromewebstore.google.com/detail/ranorex-automation/gloodibamhhfeodllcjhkdnlgcbihlcp"
+    }
+  ],
+  "github_trending": [
+    {
+      "name": "physicsdolphin/nv-uefi-unlocker",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "today_stars": "1,568 stars today"
+    },
+    {
+      "name": "mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "today_stars": "1,052 stars today"
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "today_stars": "912 stars today"
+    },
+    {
+      "name": "t8y2/motty",
+      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "today_stars": "160 stars today"
+    },
+    {
+      "name": "AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "today_stars": "37 stars today"
+    }
+  ],
+  "hacker_news": [
+    {
+      "title": "TRELLIS.3",
+      "author": "lasajar",
+      "score": 473,
+      "comments": 152,
+      "url": "https://microsoft.github.io/TRELLIS.3/"
+    },
+    {
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "author": "mattgodbolt",
+      "score": 44,
+      "comments": 74,
+      "url": "https://ooopsie.dev/"
+    },
+    {
+      "title": "localhost has automatic subdomains",
+      "author": "michalc",
+      "score": 763,
+      "comments": 174,
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"
+    },
+    {
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "author": "smsm42",
+      "score": 204,
+      "comments": 47,
+      "url": "https://news.ycombinator.com/item?id=51150413"
+    },
+    {
+      "title": "What if the bottleneck is software demand, not supply?",
+      "author": "lokicik",
+      "score": 307,
+      "comments": 325,
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/"
+    }
+  ]
+}
